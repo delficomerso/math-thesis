@@ -1,0 +1,14 @@
+botorch==0.18.1
+gdsfactory==9.49.0
+gdsfactoryplus==1.8.24
+gpytorch==1.15.2
+ipykernel==7.3.0
+ipython==9.15.0
+klayout==0.30.9
+matplotlib==3.11.1
+meshio==5.3.5
+numpy==2.5.1
+pyvista==0.48.4
+scipy==1.18.0
+shapely==2.1.2
+torch==2.13.0

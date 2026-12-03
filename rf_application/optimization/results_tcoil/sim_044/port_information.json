@@ -1,0 +1,51 @@
+{
+    "ports": [
+        {
+            "portnumber": 1,
+            "name": "P1",
+            "Z0": 50,
+            "type": "via",
+            "direction": "Z",
+            "length": 9.770000000000001,
+            "width": 5.0,
+            "xmin": -9.89,
+            "xmax": -4.890000000000001,
+            "ymin": -45.025,
+            "ymax": -45.025,
+            "zmin": 1.26,
+            "zmax": 11.030000000000001
+        },
+        {
+            "portnumber": 2,
+            "name": "P2",
+            "Z0": 50,
+            "type": "via",
+            "direction": "Z",
+            "length": 9.770000000000001,
+            "width": 5.0,
+            "xmin": 4.890000000000001,
+            "xmax": 9.89,
+            "ymin": -45.025,
+            "ymax": -45.025,
+            "zmin": 1.26,
+            "zmax": 11.030000000000001
+        },
+        {
+            "portnumber": 3,
+            "name": "P3",
+            "Z0": 50,
+            "type": "via",
+            "direction": "Z",
+            "length": 9.770000000000001,
+            "width": 5.0,
+            "xmin": -2.5,
+            "xmax": 2.5,
+            "ymin": -45.025,
+            "ymax": -45.025,
+            "zmin": 1.26,
+            "zmax": 11.030000000000001
+        }
+    ],
+    "unit": 1e-06,
+    "name": "palace"
+}

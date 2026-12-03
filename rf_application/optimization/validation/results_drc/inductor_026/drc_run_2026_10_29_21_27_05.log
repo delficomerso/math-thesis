@@ -1,0 +1,12 @@
+29-Oct-2026 18:27:05 | INFO    | KLayout version detected: 0.30.12 (required >= 0.30.5)
+29-Oct-2026 18:27:05 | WARNING | KLayout binary version (0.30.12) differs from the imported klayout Python package version (0.30.9). Re-align with: pip install klayout==0.30.12
+29-Oct-2026 18:27:05 | INFO    | Using DRC JSON file: /home/delfi/Documents/tesis_de_licenciatura/IHP-Open-PDK/ihp-sg13g2/libs.tech/klayout/python/sg13g2_pycell_lib/sg13g2_tech_mod.json
+29-Oct-2026 18:27:05 | INFO    | Running IHP-SG13G2 main checks on design /home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/results_drc/inductor_026.gds, topcell: Unnamed_29
+29-Oct-2026 18:27:10 | INFO    | Running IHP-SG13G2 sg13g2_maximal checks on design /home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/results_drc/inductor_026.gds, topcell: Unnamed_29
+29-Oct-2026 18:27:15 | INFO    | Completed running Sg13g2_maximal checks.
+29-Oct-2026 18:27:15 | ERROR   | ==================================================================================
+29-Oct-2026 18:27:15 | ERROR   | ❌ --- KLayout DRC Check Failed: Violations were detected in the layout. --- ❌
+29-Oct-2026 18:27:15 | ERROR   | ==================================================================================
+29-Oct-2026 18:27:15 | ERROR   | Violated rules are : {'topmetal1_drw_Offgrid', 'topvia2_drw_Offgrid', 'topmetal2_drw_Offgrid'}
+
+29-Oct-2026 18:27:15 | INFO    | Total DRC Run time: 10.45 seconds (including execution, analysis, and reporting)

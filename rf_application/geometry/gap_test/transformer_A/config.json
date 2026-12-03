@@ -1,0 +1,208 @@
+{
+    "Problem": {
+        "Type": "Driven",
+        "Verbose": 3,
+        "Output": "output/palace"
+    },
+    "Model": {
+        "Mesh": "palace.msh",
+        "L0": 1e-06,
+        "Refinement": {
+            "UniformLevels": 0,
+            "Tol": 0.01,
+            "MaxIts": 0
+        }
+    },
+    "Solver": {
+        "Linear": {
+            "Type": "Default",
+            "KSPType": "GMRES",
+            "Tol": 1e-06,
+            "MaxIts": 400
+        },
+        "Order": 2,
+        "Device": "CPU",
+        "Driven": {
+            "Samples": [
+                {
+                    "Type": "Linear",
+                    "MinFreq": 1.0,
+                    "MaxFreq": 100.0,
+                    "SaveStep": 0,
+                    "FreqStep": 1.0
+                }
+            ],
+            "AdaptiveTol": 0.02,
+            "AdaptiveMaxSamples": 20
+        }
+    },
+    "Domains": {
+        "Materials": [
+            {
+                "Attributes": [
+                    3
+                ],
+                "Permittivity": 11.9,
+                "Conductivity": 2.0
+            },
+            {
+                "Attributes": [
+                    4
+                ],
+                "Permittivity": 4.1,
+                "LossTan": 0.0
+            },
+            {
+                "Attributes": [
+                    5
+                ],
+                "Permittivity": 7.5,
+                "LossTan": 0.001
+            },
+            {
+                "Attributes": [
+                    6
+                ],
+                "Permittivity": 1.0,
+                "LossTan": 0.0
+            },
+            {
+                "Attributes": [
+                    1
+                ],
+                "Permittivity": 1.0,
+                "Conductivity": 18200000.0
+            },
+            {
+                "Attributes": [
+                    2
+                ],
+                "Permittivity": 1.0,
+                "Conductivity": 18200000.0
+            }
+        ],
+        "Postprocessing": {
+            "Energy": [],
+            "Probe": []
+        }
+    },
+    "Boundaries": {
+        "Conductivity": [
+            {
+                "Attributes": [
+                    7
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 0.4900000000000002
+            },
+            {
+                "Attributes": [
+                    8
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 0.4900000000000002
+            },
+            {
+                "Attributes": [
+                    9
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 0.41999999999999993
+            },
+            {
+                "Attributes": [
+                    10
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 0.41999999999999993
+            },
+            {
+                "Attributes": [
+                    11
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 0.48999999999999977
+            },
+            {
+                "Attributes": [
+                    12
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 0.48999999999999977
+            },
+            {
+                "Attributes": [
+                    13
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 2.000000000000001
+            },
+            {
+                "Attributes": [
+                    14
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 2.000000000000001
+            },
+            {
+                "Attributes": [
+                    15
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 3.0
+            },
+            {
+                "Attributes": [
+                    16
+                ],
+                "Conductivity": 37700000.0,
+                "Thickness": 3.0
+            }
+        ],
+        "LumpedPort": [
+            {
+                "Index": 1,
+                "Direction": "Z",
+                "Excitation": 1,
+                "Attributes": [
+                    17
+                ],
+                "R": 50
+            },
+            {
+                "Index": 2,
+                "Direction": "Z",
+                "Excitation": 2,
+                "Attributes": [
+                    18
+                ],
+                "R": 50
+            },
+            {
+                "Index": 3,
+                "Direction": "Z",
+                "Excitation": 3,
+                "Attributes": [
+                    19
+                ],
+                "R": 50
+            },
+            {
+                "Index": 4,
+                "Direction": "Z",
+                "Excitation": 4,
+                "Attributes": [
+                    20
+                ],
+                "R": 50
+            }
+        ],
+        "WavePort": [],
+        "Absorbing": {
+            "Attributes": [
+                28
+            ],
+            "Order": 2
+        }
+    }
+}

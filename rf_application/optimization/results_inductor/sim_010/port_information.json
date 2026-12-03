@@ -1,0 +1,21 @@
+{
+    "ports": [
+        {
+            "portnumber": 1,
+            "name": "Pdiff",
+            "Z0": 50,
+            "type": "lumped",
+            "direction": "X",
+            "length": 2.12,
+            "width": 3.0,
+            "xmin": -1.06,
+            "xmax": 1.06,
+            "ymin": -31.35,
+            "ymax": -31.35,
+            "zmin": 11.030000000000001,
+            "zmax": 14.030000000000001
+        }
+    ],
+    "unit": 1e-06,
+    "name": "palace"
+}

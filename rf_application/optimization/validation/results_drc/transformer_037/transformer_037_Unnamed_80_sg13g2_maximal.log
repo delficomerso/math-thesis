@@ -1,0 +1,9 @@
+# Logfile created on 2026-10-29 18:32:48 -0300 by logger.rb/v1.6.0
+2026-10-29 18:32:48 -0300: Memory Usage (426664K) : Starting running IHP-SG13G2 Klayout DRC maximum runset on /home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/results_drc/transformer_037.gds
+2026-10-29 18:32:48 -0300: Memory Usage (426664K) : Ruby Version for klayout: 3.3.8
+2026-10-29 18:32:48 -0300: Memory Usage (428024K) : Loading database to memory is complete.
+2026-10-29 18:32:48 -0300: Memory Usage (428024K) : IHP-SG13G2 Klayout DRC maximum runset output at: /home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/results_drc/transformer_037/transformer_037_Unnamed_80_sg13g2_maximal.lyrdb
+2026-10-29 18:32:48 -0300: Memory Usage (428024K) : Evaluate switches.
+2026-10-29 18:32:48 -0300: Memory Usage (428024K) : Klayout will use 14 thread(s)
+2026-10-29 18:32:48 -0300: Memory Usage (428024K) : deep mode is enabled for sg13g2_maximal runset.
+2026-10-29 18:32:51 -0300: Memory Usage (446148K) : KLayout DRC run for maximum ruleSet completed in 2.43 seconds

@@ -1,0 +1,10 @@
+29-Oct-2026 18:27:16 | INFO    | KLayout version detected: 0.30.12 (required >= 0.30.5)
+29-Oct-2026 18:27:16 | WARNING | KLayout binary version (0.30.12) differs from the imported klayout Python package version (0.30.9). Re-align with: pip install klayout==0.30.12
+29-Oct-2026 18:27:16 | INFO    | Using DRC JSON file: /home/delfi/Documents/tesis_de_licenciatura/IHP-Open-PDK/ihp-sg13g2/libs.tech/klayout/python/sg13g2_pycell_lib/sg13g2_tech_mod.json
+29-Oct-2026 18:27:16 | INFO    | Running IHP-SG13G2 main checks on design /home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/results_drc/inductor_026_snapped.gds, topcell: Unnamed_29
+29-Oct-2026 18:27:21 | INFO    | Running IHP-SG13G2 sg13g2_maximal checks on design /home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/results_drc/inductor_026_snapped.gds, topcell: Unnamed_29
+29-Oct-2026 18:27:26 | INFO    | Completed running Sg13g2_maximal checks.
+29-Oct-2026 18:27:26 | INFO    | =====================================================================================
+29-Oct-2026 18:27:26 | INFO    | ✅ --- KLayout DRC Check Passed: No DRC violations detected in the layout. --- ✅
+29-Oct-2026 18:27:26 | INFO    | =====================================================================================
+29-Oct-2026 18:27:26 | INFO    | Total DRC Run time: 10.25 seconds (including execution, analysis, and reporting)

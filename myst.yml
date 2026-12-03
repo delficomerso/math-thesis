@@ -1,0 +1,44 @@
+version: 1
+project:
+  title: Gaussian Processes and Bayesian Optimization
+  description: Notebooks and code that accompany the thesis.
+  toc:
+    - file: README.md
+    - title: Gaussian processes
+      children:
+        - file: gaussian_processes/gaussian_processes.ipynb
+        - file: gaussian_processes/prior_design.ipynb
+        - file: gaussian_processes/hyperparameters.ipynb
+        - file: gaussian_processes/continuity_and_global_maximum.ipynb
+    - title: Bayesian optimization
+      children:
+        - file: bayesian_optimization/decision_theory.ipynb
+        - file: bayesian_optimization/utility_functions.ipynb
+        - file: bayesian_optimization/optimization_policies.ipynb
+    - title: Multi-objective optimization
+      children:
+        - file: multiobjective_optimization/joint_gaussian_processes.ipynb
+        - file: multiobjective_optimization/pareto_and_hypervolume.ipynb
+        - file: multiobjective_optimization/expected_hypervolume_improvement.ipynb
+    - title: Applications
+      children:
+        - file: applications/application_rosenbrock.ipynb
+        - file: applications/application_himmelblau.ipynb
+        - file: applications/application_branin_currin.ipynb
+    - title: RF application
+      children:
+        - title: Geometry
+          children:
+            - file: rf_application/geometry/rf_geometries.ipynb
+            - file: rf_application/geometry/gap_port_test.ipynb
+        - title: Optimization
+          children:
+            - file: rf_application/optimization/bo_inductor.ipynb
+            - file: rf_application/optimization/bo_transformer.ipynb
+            - file: rf_application/optimization/bo_tcoil.ipynb
+        - title: Validation
+          children:
+            - file: rf_application/optimization/validation/drc_front.ipynb
+            - file: rf_application/optimization/validation/numerical_error_study.ipynb
+site:
+  template: book-theme

@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "solver": "palace",
+  "simulation": {
+    "problem_type": "Driven",
+    "field_order": 2,
+    "device": "CPU",
+    "linear_solver": {
+      "Type": "MUMPS",
+      "KSPType": "GMRES",
+      "Tol": 1e-06,
+      "MaxIts": 400,
+      "MGMaxLevels": 100,
+      "PCMatReal": false,
+      "ComplexCoarseSolve": true
+    },
+    "refinement": {
+      "UniformLevels": 0,
+      "Tol": 0.01,
+      "MaxIts": 0
+    }
+  },
+  "mesh": {
+    "bbox": {
+      "xmin": -98.77500010000001,
+      "ymin": -87.84500010000001,
+      "zmin": -185.0000001,
+      "xmax": 98.77500010000001,
+      "ymax": 98.77500010000001,
+      "zmax": 65.93000010000002
+    },
+    "nodes": 6691,
+    "elements": 51019,
+    "element_type": 4,
+    "dimension": 3,
+    "geometry_orders": [
+      1
+    ],
+    "elements_by_type": {
+      "Line 2": 1865,
+      "Triangle 3": 11392,
+      "Tetrahedron 4": 37612,
+      "Point": 150
+    },
+    "tetrahedra": 37612,
+    "topology": {
+      "edges": 44551,
+      "triangular_faces": 75473
+    },
+    "field_dofs": {
+      "estimated_field_dofs": 240048,
+      "field_order": 2,
+      "problem_type": "Driven",
+      "method": "tetrahedral_nd_topology_v1",
+      "scope": "before_palace_preprocessing"
+    },
+    "kappa": {
+      "max": 99.58249162661662,
+      "worst_element_tag": 37240,
+      "singular_elements": 0,
+      "sample_location": "tetrahedron center"
+    },
+    "quality": {
+      "min": 0.01,
+      "max": 1.0,
+      "mean": 0.582
+    },
+    "sicn": {
+      "min": 0.028,
+      "mean": 0.63,
+      "invalid": 0
+    },
+    "edge_length": {
+      "min": 0.42,
+      "max": 82.598
+    },
+    "groups": {
+      "volumes": [
+        {
+          "name": "topvia2",
+          "tag": 1,
+          "elements": 29,
+          "edge_length": {
+            "min": 0.6363961030678917,
+            "max": 2.9410882339705497
+          }
+        },
+        {
+          "name": "silicon",
+          "tag": 2,
+          "elements": 6048,
+          "edge_length": {
+            "min": 2.099085137708909,
+            "max": 59.847676910821775
+          }
+        },
+        {
+          "name": "sio2",
+          "tag": 3,
+          "elements": 12906,
+          "edge_length": {
+            "min": 0.41999999999999993,
+            "max": 19.438622425476503
+          }
+        },
+        {
+          "name": "sin",
+          "tag": 4,
+          "elements": 3504,
+          "edge_length": {
+            "min": 1.529724029654493,
+            "max": 13.938320943344095
+          }
+        },
+        {
+          "name": "air",
+          "tag": 5,
+          "elements": 15125,
+          "edge_length": {
+            "min": 0.41999999999999993,
+            "max": 82.59818677999571
+          }
+        }
+      ],
+      "surfaces": [
+        {
+          "name": "metal1_xy",
+          "tag": 6,
+          "elements": 1176,
+          "edge_length": {
+            "min": 1.9197561562027148,
+            "max": 6.440863255953309
+          }
+        },
+        {
+          "name": "metal1_z",
+          "tag": 7,
+          "elements": 442,
+          "edge_length": {
+            "min": 0.41999999999999993,
+            "max": 3.016936908119864
+          }
+        },
+        {
+          "name": "topmetal1_xy",
+          "tag": 8,
+          "elements": 72,
+          "edge_length": {
+            "min": 0.6363961030678917,
+            "max": 3.0257643048780114
+          }
+        },
+        {
+          "name": "topmetal1_z",
+          "tag": 9,
+          "elements": 88,
+          "edge_length": {
+            "min": 1.4284257068535273,
+            "max": 2.7973439821099113
+          }
+        },
+        {
+          "name": "topmetal2_xy",
+          "tag": 10,
+          "elements": 620,
+          "edge_length": {
+            "min": 0.6363961030678917,
+            "max": 3.232453045927227
+          }
+        },
+        {
+          "name": "topmetal2_z",
+          "tag": 11,
+          "elements": 952,
+          "edge_length": {
+            "min": 1.7906029099397611,
+            "max": 3.0
+          }
+        },
+        {
+          "name": "P1",
+          "tag": 12,
+          "elements": 16,
+          "edge_length": {
+            "min": 1.591165419569212,
+            "max": 2.4425361670407284
+          }
+        },
+        {
+          "name": "P2",
+          "tag": 13,
+          "elements": 16,
+          "edge_length": {
+            "min": 1.591165419569212,
+            "max": 2.4425361670407284
+          }
+        },
+        {
+          "name": "P3",
+          "tag": 14,
+          "elements": 16,
+          "edge_length": {
+            "min": 1.5911654195692124,
+            "max": 2.4425361670407284
+          }
+        },
+        {
+          "name": "sio2__topvia2",
+          "tag": 15,
+          "elements": 16,
+          "edge_length": {
+            "min": 0.8999999999999986,
+            "max": 2.9410882339705497
+          }
+        },
+        {
+          "name": "air__silicon",
+          "tag": 16,
+          "elements": 3382,
+          "edge_length": {
+            "min": 2.1034784275604936,
+            "max": 39.19142688502347
+          }
+        },
+        {
+          "name": "silicon__sio2",
+          "tag": 17,
+          "elements": 660,
+          "edge_length": {
+            "min": 2.099085137708909,
+            "max": 19.438622425476503
+          }
+        },
+        {
+          "name": "air__sio2",
+          "tag": 18,
+          "elements": 1156,
+          "edge_length": {
+            "min": 0.8400000000000001,
+            "max": 6.5436481438320575
+          }
+        },
+        {
+          "name": "sin__sio2",
+          "tag": 19,
+          "elements": 1060,
+          "edge_length": {
+            "min": 1.7904927673160453,
+            "max": 13.938320943344095
+          }
+        },
+        {
+          "name": "air__sin",
+          "tag": 20,
+          "elements": 1222,
+          "edge_length": {
+            "min": 1.6286861363735896,
+            "max": 12.671103312670423
+          }
+        },
+        {
+          "name": "air__None",
+          "tag": 21,
+          "elements": 498,
+          "edge_length": {
+            "min": 6.163195240833397,
+            "max": 82.59818677999571
+          }
+        }
+      ]
+    },
+    "versions": {
+      "gsim": "0.7.0",
+      "gmsh": "4.15.2"
+    },
+    "gmsh_options": {
+      "General.NumThreads": 1.0,
+      "Mesh.MaxNumThreads1D": 1.0,
+      "Mesh.MaxNumThreads2D": 1.0,
+      "Mesh.MaxNumThreads3D": 1.0,
+      "Mesh.Algorithm": 5.0,
+      "Mesh.Algorithm3D": 1.0,
+      "Mesh.Reproducible": 0.0,
+      "Mesh.RandomSeed": 1.0,
+      "Mesh.RandomFactor": 1e-09,
+      "Mesh.MeshSizeMin": 0.0,
+      "Mesh.MeshSizeMax": 1e+22,
+      "Mesh.MeshSizeFactor": 1.0,
+      "Mesh.MeshSizeFromPoints": 0.0,
+      "Mesh.MeshSizeFromCurvature": 0.0,
+      "Mesh.MeshSizeExtendFromBoundary": 0.0,
+      "Mesh.ElementOrder": 1.0,
+      "Mesh.SecondOrderLinear": 0.0,
+      "Mesh.Optimize": 1.0
+    },
+    "mesh_hash": "sha256:8c7b3f1932b22cd321a13aff6127bbbe8d7b999dbff471717ceee3fbbfa9bcba"
+  }
+}

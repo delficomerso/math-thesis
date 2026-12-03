@@ -1,0 +1,2640 @@
+>> /usr/bin/mpirun -n 30 --use-hwthread-cpus --bind-to none --map-by slot /opt/palace/bin/palace-x86_64.bin config.json
+
+_____________     _______
+_____   __   \____ __   /____ ____________
+____   /_/  /  __ ` /  /  __ ` /  ___/  _ \
+___   _____/  /_/  /  /  /_/  /  /__/  ___/
+  /__/     \___,__/__/\___,__/\_____\_____/
+
+Git changeset ID: e1bdf9b7d8eb09cf32f947510b527ad879cc9e15
+Running with 30 MPI processes, 1 OpenMP thread
+Device configuration: omp,cpu
+Memory configuration: host-std
+libCEED backend: /cpu/self/xsmm/blocked
+
+Added 13099 duplicate vertices for interior boundaries in the mesh
+Added 26182 duplicate boundary elements for interior boundaries in the mesh
+
+Characteristic length and time scales:
+ Lc = 2.743e-04 m, tc = 9.150e-04 ns
+Finished partitioning mesh into 30 subdomains
+
+Mesh curvature order: 1
+Mesh bounding box:
+ (Xmin, Ymin, Zmin) = (-1.371e-04, -1.371e-04, -1.850e-04) m
+ (Xmax, Ymax, Zmax) = (+1.371e-04, +1.371e-04, +6.593e-05) m
+
+Parallel Mesh Stats:
+
+                minimum     average     maximum       total
+ vertices           892        1278        2427       38348
+ edges             5762        7036        9786      211088
+ faces             9585       10628       12348      318868
+ elements          4656        4870        5016      146119
+ neighbors            1           9          20
+
+            minimum     maximum
+ h      0.000106612     0.25951
+ kappa      1.02663      292388
+
+Estimated current per-rank memory usage is: Min. 48.9M, Max. 151.0M, Avg. 53.0M, Total 1.6G
+Estimated current per-node memory usage is: Min. 1.6G, Max. 1.6G, Avg. 1.6G, Total 1.6G
+
+Configuring Robin absorbing BC (order 2) at attributes:
+ 19
+
+Configuring Robin finite conductivity BC at attributes:
+ 6: σ = 3.770e+07 S/m, h = 4.200e-07 m, n = (-0.0,+0.0,+1.0)
+ 7: σ = 3.770e+07 S/m, h = 4.200e-07 m, n = (-0.0,+1.0,+0.0)
+ 8: σ = 3.770e+07 S/m, h = 2.000e-06 m, n = (+0.0,-0.0,+1.0)
+ 9: σ = 3.770e+07 S/m, h = 2.000e-06 m, n = (-0.6,+0.8,+0.0)
+ 10: σ = 3.770e+07 S/m, h = 3.000e-06 m, n = (+0.0,+0.0,+1.0)
+ 11: σ = 3.770e+07 S/m, h = 3.000e-06 m, n = (-0.9,-0.5,-0.0)
+
+Configuring Robin impedance BC for lumped ports at attributes:
+ 12: Rs = 2.660e+01 Ω/sq, n = (-0.0,-1.0,+0.0)
+
+Configuring lumped port circuit properties:
+ Index = 1: R = 5.000e+01 Ω
+
+Configuring lumped port excitation source term at attributes:
+ 12: Index = 1
+
+Computing adaptive fast frequency response for:
+Excitation with index 1 has contributions from:
+ Lumped port  1
+
+Beginning PROM construction offline phase:
+ 100 points for frequency sweep over [1.000e+00, 1.000e+02] GHz
+
+Assembling system matrices, number of global unknowns:
+ H1 (p = 2): 249436, ND (p = 2): 1059912, RT (p = 2): 1394961
+ Operator assembly level: Partial
+ Mesh geometries:
+  Tetrahedron: P = 20, Q = 14 (quadrature order = 4)
+
+Assembling multigrid hierarchy:
+ Level 0 (p = 1): 211088 unknowns
+ Level 1 (p = 2): 1059912 unknowns
+ Level 0 (auxiliary) (p = 1): 38348 unknowns
+ Level 1 (auxiliary) (p = 2): 249436 unknowns
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   1      422176
+      executing #MPI =     30 and #OMP =      1
+
+ =================================================
+ MUMPS compiled with option -DGEMMT_AVAILABLE
+ MUMPS compiled with option -Dmetis
+ MUMPS compiled with option -Dparmetis
+ MUMPS compiled with option -Dpord
+ This MUMPS version includes code for mixed precision BLR including memory accessors during solve
+ =================================================
+L D L^T Solver for general symmetric matrices
+Type of parallelism: Working host
+
+ ****** ANALYSIS STEP ********
+
+ ** Maximum transversal (ICNTL(6)) not allowed because matrix is distributed
+ Processing a graph of size:    422176 with      11581864 edges
+ Ordering based on METIS
+ ELAPSED TIME SPENT IN METIS reordering  =      2.7690
+ SYMBOLIC based on column counts 
+ ELAPSED TIME IN symbolic factorization  =      0.1826
+ A root of estimated size         2020  has been selected for Scalapack.
+
+Leaving analysis phase with  ...
+ INFOG(1)                                       =               0
+ INFOG(2)                                       =               0
+ -- (20) Number of entries in factors (estim.)  =       140437180
+ --  (3) Real space for factors    (estimated)  =       148896075
+ --  (4) Integer space for factors (estimated)  =         4458612
+ --  (5) Maximum frontal size      (estimated)  =            4464
+ --  (6) Number of nodes in the tree            =           16917
+ -- (32) Type of analysis effectively used      =               1
+ --  (7) Ordering option effectively used       =               5
+ ICNTL (6) Maximum transversal option           =               0
+ ICNTL (7) Pivot order option                   =               7
+ ICNTL(12) Ordering symmetric indef. matrices   =               1
+ ICNTL(13) Parallelism/splitting of root node   =               0
+ ICNTL(14) Percentage of memory relaxation      =              20
+ ICNTL(15) Analysis by block effectively used   =               0
+ ICNTL(18) Distributed input matrix (on if >0)  =               3
+ ICNTL(32) Forward elimination during facto.    =               0
+ ICNTL(35) BLR activation                       =               0
+ ICNTL(48) Tree based multithreading (effective)=               0
+ ICNTL(58) Symbolic factorization option        =               2
+ Number of level 2 nodes                        =              45
+ Number of split nodes                          =               2
+ RINFOG(1) Operations during elimination (estim)= 2.182D+11
+ Distributed matrix entry format (ICNTL(18))    =               3
+
+ MEMORY ESTIMATIONS ... 
+ Estimations with standard Full-Rank (FR) factorization:
+    Maximum estim. space in Mbytes, IC facto.    (INFOG(16)):             310
+    Total space in MBytes, IC factorization      (INFOG(17)):            7358
+    Maximum estim. space in Mbytes, OOC facto.   (INFOG(26)):             241
+    Total space in MBytes,  OOC factorization    (INFOG(27)):            6512
+
+ Elapsed time in analysis driver=       3.1917
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   2      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+****** FACTORIZATION STEP ********
+
+ GLOBAL STATISTICS PRIOR NUMERICAL FACTORIZATION ...
+ Number of working processes                =              30
+ ICNTL(22) Out-of-core option               =               0
+ ICNTL(35) BLR activation (eff. choice)     =               0
+ ICNTL(37) BLR CB compression (eff. choice) =               0
+ ICNTL(40) Mixed/adaptive precision BLR     =               0
+ ICNTL(49) Compact workarray S (end facto.) =               0
+ ICNTL(56) Effective value during facto.    =               0
+ ICNTL(14) Memory relaxation                =              20
+ INFOG(3) Real space for factors (estimated)=       148896075
+ INFOG(4) Integer space for factors (estim.)=         4458612
+ Maximum frontal size (estimated)           =            4464
+ Number of nodes in the tree                =           16917
+ ICNTL(23) Memory allowed (value on host)   =               0
+           Sum over all procs               =               0
+ Memory provided by user, sum of LWK_USER   =               0
+ Effective threshold for pivoting, CNTL(1)  =      0.1000D-01
+
+ Statistics on the scaling phase
+ Elapsed time for scaling                   =      0.0334
+ Max difference from 1 after scaling the entries for ONE-NORM (option 7/8)   = 0.10D+00
+
+ Average Effective size of S     (based on INFO(39))=              9904345
+
+ Redistrib: total data local/sent           =          304989         9706452
+ Elapsed time to reformat/distribute matrix =      0.0434
+
+
+ Allocated buffers
+ ------------------
+ Size of reception buffer in bytes ...... =      2411660
+ Size of async. emission buffer (bytes).. =      9670746
+ Small emission buffer (bytes) .......... =        20372
+ ** Memory allocated, max in Mbytes             (INFOG(18)):         311
+
+ ** Memory allocated, total in Mbytes           (INFOG(19)):        7379
+ ** Memory effectively used, max in  Mbytes     (INFOG(21)):         283
+ ** Memory effectively used, total in Mbytes    (INFOG(22)):        6740
+
+ Elapsed time to process root node                  =      0.0441
+
+ Elapsed time for factorization                     =      0.8230
+
+Leaving factorization with ...
+ RINFOG (2) Operations in node assembly             = 2.647D+08
+ ------ (3) Operations in node elimination          = 2.487D+11
+ ICNTL  (8) Scaling effectively used                =               7
+ INFOG  (9) Real space for factors                  =       154552857
+ INFOG (10) Integer space for factors               =         4388784
+ INFOG (11) Maximum front size                      =            4736
+ INFOG (29) Number of entries in factors            =       145556056
+ INFOG (12) Number of negative pivots               =          209975
+ INFOG (13) Number of delayed pivots                =            4501
+ Number of 2x2 pivots in type 1 nodes               =            1081
+ Number of 2x2 pivots in type 2 nodes               =              58
+ RINFOG(19) Smallest pivot WITH perturbed pivots    = 9.446D-11
+ RINFOG(20) Smallest pivot WITHOUT perturbed pivots = 9.446D-11
+ RINFOG(21) Largest pivot in absolute value         = 4.471D+01
+ INFOG (24) Effective value of ICNTL(12)            =               1
+ INFOG (14) Number of memory compress               =              46
+
+ Elapsed time in factorization driver               =      0.9042
+
+  Residual norms for GMRES solve
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.002057
+ Time in solution step (fwd/bwd)  =       0.044066
+  .. Time in forward (fwd) step   =          0.020736
+  .. Time in ScaLAPACK root       =          0.002227
+  .. Time in backward (bwd) step  =          0.021060
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004199
+
+ Elapsed time in solve driver=       0.0580
+  0 (restart 0) KSP residual norm 3.271819e+00
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001831
+ Time in solution step (fwd/bwd)  =       0.042335
+  .. Time in forward (fwd) step   =          0.019729
+  .. Time in ScaLAPACK root       =          0.002091
+  .. Time in backward (bwd) step  =          0.020499
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003970
+
+ Elapsed time in solve driver=       0.0572
+  1 (restart 0) KSP residual norm 2.383498e-01
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001665
+ Time in solution step (fwd/bwd)  =       0.041989
+  .. Time in forward (fwd) step   =          0.019921
+  .. Time in ScaLAPACK root       =          0.002137
+  .. Time in backward (bwd) step  =          0.019914
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004108
+
+ Elapsed time in solve driver=       0.0543
+  2 (restart 0) KSP residual norm 2.512351e-02
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001700
+ Time in solution step (fwd/bwd)  =       0.041796
+  .. Time in forward (fwd) step   =          0.019967
+  .. Time in ScaLAPACK root       =          0.002124
+  .. Time in backward (bwd) step  =          0.019689
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003955
+
+ Elapsed time in solve driver=       0.0539
+  3 (restart 0) KSP residual norm 2.749016e-03
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001605
+ Time in solution step (fwd/bwd)  =       0.041828
+  .. Time in forward (fwd) step   =          0.019969
+  .. Time in ScaLAPACK root       =          0.002109
+  .. Time in backward (bwd) step  =          0.019735
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004068
+
+ Elapsed time in solve driver=       0.0535
+  4 (restart 0) KSP residual norm 5.431501e-04
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001911
+ Time in solution step (fwd/bwd)  =       0.041780
+  .. Time in forward (fwd) step   =          0.019785
+  .. Time in ScaLAPACK root       =          0.002104
+  .. Time in backward (bwd) step  =          0.019876
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004076
+
+ Elapsed time in solve driver=       0.0567
+  5 (restart 0) KSP residual norm 1.122785e-04
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001687
+ Time in solution step (fwd/bwd)  =       0.041774
+  .. Time in forward (fwd) step   =          0.019769
+  .. Time in ScaLAPACK root       =          0.002083
+  .. Time in backward (bwd) step  =          0.019905
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004028
+
+ Elapsed time in solve driver=       0.0539
+  6 (restart 0) KSP residual norm 2.858980e-05
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001631
+ Time in solution step (fwd/bwd)  =       0.041702
+  .. Time in forward (fwd) step   =          0.019572
+  .. Time in ScaLAPACK root       =          0.002062
+  .. Time in backward (bwd) step  =          0.020051
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004099
+
+ Elapsed time in solve driver=       0.0534
+  7 (restart 0) KSP residual norm 1.240822e-05
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001634
+ Time in solution step (fwd/bwd)  =       0.042008
+  .. Time in forward (fwd) step   =          0.019970
+  .. Time in ScaLAPACK root       =          0.002059
+  .. Time in backward (bwd) step  =          0.019964
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004061
+
+ Elapsed time in solve driver=       0.0539
+  8 (restart 0) KSP residual norm 4.063456e-06
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001700
+ Time in solution step (fwd/bwd)  =       0.042066
+  .. Time in forward (fwd) step   =          0.020077
+  .. Time in ScaLAPACK root       =          0.002081
+  .. Time in backward (bwd) step  =          0.019893
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004025
+
+ Elapsed time in solve driver=       0.0542
+  9 (restart 0) KSP residual norm 1.295498e-06
+GMRES solver converged in 9 iterations (avg. reduction factor: 1.944e-01)
+ Field energy E (8.905e-15 J) + H (2.437e-11 J) = 2.438e-11 J
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   2      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+****** FACTORIZATION STEP ********
+
+ GLOBAL STATISTICS PRIOR NUMERICAL FACTORIZATION ...
+ Number of working processes                =              30
+ ICNTL(22) Out-of-core option               =               0
+ ICNTL(35) BLR activation (eff. choice)     =               0
+ ICNTL(37) BLR CB compression (eff. choice) =               0
+ ICNTL(40) Mixed/adaptive precision BLR     =               0
+ ICNTL(49) Compact workarray S (end facto.) =               0
+ ICNTL(56) Effective value during facto.    =               0
+ ICNTL(14) Memory relaxation                =              20
+ INFOG(3) Real space for factors (estimated)=       148896075
+ INFOG(4) Integer space for factors (estim.)=         4458612
+ Maximum frontal size (estimated)           =            4464
+ Number of nodes in the tree                =           16917
+ ICNTL(23) Memory allowed (value on host)   =               0
+           Sum over all procs               =               0
+ Memory provided by user, sum of LWK_USER   =               0
+ Effective threshold for pivoting, CNTL(1)  =      0.1000D-01
+
+ Statistics on the scaling phase
+ Elapsed time for scaling                   =      0.0301
+ Max difference from 1 after scaling the entries for ONE-NORM (option 7/8)   = 0.10D+00
+
+ Average Effective size of S     (based on INFO(39))=              9904345
+
+ Redistrib: total data local/sent           =          304989         9706452
+ Elapsed time to reformat/distribute matrix =      0.0436
+
+
+ Allocated buffers
+ ------------------
+ Size of reception buffer in bytes ...... =      2411660
+ Size of async. emission buffer (bytes).. =      9670746
+ Small emission buffer (bytes) .......... =        20372
+ ** Memory allocated, max in Mbytes             (INFOG(18)):         311
+
+ ** Memory allocated, total in Mbytes           (INFOG(19)):        7377
+ ** Memory effectively used, max in  Mbytes     (INFOG(21)):         279
+ ** Memory effectively used, total in Mbytes    (INFOG(22)):        6673
+
+ Elapsed time to process root node                  =      0.0338
+
+ Elapsed time for factorization                     =      0.7101
+
+Leaving factorization with ...
+ RINFOG (2) Operations in node assembly             = 2.553D+08
+ ------ (3) Operations in node elimination          = 2.201D+11
+ ICNTL  (8) Scaling effectively used                =               7
+ INFOG  (9) Real space for factors                  =       149355346
+ INFOG (10) Integer space for factors               =         4371719
+ INFOG (11) Maximum front size                      =            4475
+ INFOG (29) Number of entries in factors            =       140801466
+ INFOG (12) Number of negative pivots               =          210078
+ INFOG (13) Number of delayed pivots                =             340
+ Number of 2x2 pivots in type 1 nodes               =              30
+ Number of 2x2 pivots in type 2 nodes               =               3
+ RINFOG(19) Smallest pivot WITH perturbed pivots    = 8.075D-07
+ RINFOG(20) Smallest pivot WITHOUT perturbed pivots = 8.075D-07
+ RINFOG(21) Largest pivot in absolute value         = 2.620D+01
+ INFOG (24) Effective value of ICNTL(12)            =               1
+ INFOG (14) Number of memory compress               =              41
+
+ Elapsed time in factorization driver               =      0.7884
+
+  Residual norms for GMRES solve
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001967
+ Time in solution step (fwd/bwd)  =       0.048293
+  .. Time in forward (fwd) step   =          0.023240
+  .. Time in ScaLAPACK root       =          0.002071
+  .. Time in backward (bwd) step  =          0.022795
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004279
+
+ Elapsed time in solve driver=       0.0615
+  0 (restart 0) KSP residual norm 5.225524e+01
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001797
+ Time in solution step (fwd/bwd)  =       0.044517
+  .. Time in forward (fwd) step   =          0.021533
+  .. Time in ScaLAPACK root       =          0.001922
+  .. Time in backward (bwd) step  =          0.021045
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004137
+
+ Elapsed time in solve driver=       0.0578
+  1 (restart 0) KSP residual norm 3.755206e+00
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001828
+ Time in solution step (fwd/bwd)  =       0.045068
+  .. Time in forward (fwd) step   =          0.021782
+  .. Time in ScaLAPACK root       =          0.001910
+  .. Time in backward (bwd) step  =          0.021358
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.006431
+
+ Elapsed time in solve driver=       0.0603
+  2 (restart 0) KSP residual norm 4.533146e-01
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001863
+ Time in solution step (fwd/bwd)  =       0.044945
+  .. Time in forward (fwd) step   =          0.021613
+  .. Time in ScaLAPACK root       =          0.001906
+  .. Time in backward (bwd) step  =          0.021408
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004416
+
+ Elapsed time in solve driver=       0.0586
+  3 (restart 0) KSP residual norm 5.487131e-02
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001863
+ Time in solution step (fwd/bwd)  =       0.044315
+  .. Time in forward (fwd) step   =          0.021497
+  .. Time in ScaLAPACK root       =          0.001891
+  .. Time in backward (bwd) step  =          0.020908
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004145
+
+ Elapsed time in solve driver=       0.0576
+  4 (restart 0) KSP residual norm 1.625385e-02
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001757
+ Time in solution step (fwd/bwd)  =       0.044517
+  .. Time in forward (fwd) step   =          0.021382
+  .. Time in ScaLAPACK root       =          0.001897
+  .. Time in backward (bwd) step  =          0.021221
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004214
+
+ Elapsed time in solve driver=       0.0577
+  5 (restart 0) KSP residual norm 3.750814e-03
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001810
+ Time in solution step (fwd/bwd)  =       0.044024
+  .. Time in forward (fwd) step   =          0.021110
+  .. Time in ScaLAPACK root       =          0.001880
+  .. Time in backward (bwd) step  =          0.021026
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004052
+
+ Elapsed time in solve driver=       0.0570
+  6 (restart 0) KSP residual norm 1.279146e-03
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001744
+ Time in solution step (fwd/bwd)  =       0.043478
+  .. Time in forward (fwd) step   =          0.020837
+  .. Time in ScaLAPACK root       =          0.001834
+  .. Time in backward (bwd) step  =          0.020791
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004002
+
+ Elapsed time in solve driver=       0.0562
+  7 (restart 0) KSP residual norm 3.627162e-04
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001748
+ Time in solution step (fwd/bwd)  =       0.043955
+  .. Time in forward (fwd) step   =          0.021245
+  .. Time in ScaLAPACK root       =          0.001848
+  .. Time in backward (bwd) step  =          0.020846
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003966
+
+ Elapsed time in solve driver=       0.0568
+  8 (restart 0) KSP residual norm 9.983556e-05
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001983
+ Time in solution step (fwd/bwd)  =       0.043864
+  .. Time in forward (fwd) step   =          0.021094
+  .. Time in ScaLAPACK root       =          0.001858
+  .. Time in backward (bwd) step  =          0.020894
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004110
+
+ Elapsed time in solve driver=       0.0609
+  9 (restart 0) KSP residual norm 4.481970e-05
+GMRES solver converged in 9 iterations (avg. reduction factor: 2.118e-01)
+ Field energy E (2.141e-12 J) + H (9.814e-13 J) = 3.122e-12 J
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   2      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+****** FACTORIZATION STEP ********
+
+ GLOBAL STATISTICS PRIOR NUMERICAL FACTORIZATION ...
+ Number of working processes                =              30
+ ICNTL(22) Out-of-core option               =               0
+ ICNTL(35) BLR activation (eff. choice)     =               0
+ ICNTL(37) BLR CB compression (eff. choice) =               0
+ ICNTL(40) Mixed/adaptive precision BLR     =               0
+ ICNTL(49) Compact workarray S (end facto.) =               0
+ ICNTL(56) Effective value during facto.    =               0
+ ICNTL(14) Memory relaxation                =              20
+ INFOG(3) Real space for factors (estimated)=       148896075
+ INFOG(4) Integer space for factors (estim.)=         4458612
+ Maximum frontal size (estimated)           =            4464
+ Number of nodes in the tree                =           16917
+ ICNTL(23) Memory allowed (value on host)   =               0
+           Sum over all procs               =               0
+ Memory provided by user, sum of LWK_USER   =               0
+ Effective threshold for pivoting, CNTL(1)  =      0.1000D-01
+
+ Statistics on the scaling phase
+ Elapsed time for scaling                   =      0.0273
+ Max difference from 1 after scaling the entries for ONE-NORM (option 7/8)   = 0.10D+00
+
+ Average Effective size of S     (based on INFO(39))=              9904345
+
+ Redistrib: total data local/sent           =          304989         9706452
+ Elapsed time to reformat/distribute matrix =      0.0368
+
+
+ Allocated buffers
+ ------------------
+ Size of reception buffer in bytes ...... =      2411660
+ Size of async. emission buffer (bytes).. =      9670746
+ Small emission buffer (bytes) .......... =        20372
+ ** Memory allocated, max in Mbytes             (INFOG(18)):         311
+
+ ** Memory allocated, total in Mbytes           (INFOG(19)):        7377
+ ** Memory effectively used, max in  Mbytes     (INFOG(21)):         279
+ ** Memory effectively used, total in Mbytes    (INFOG(22)):        6676
+
+ Elapsed time to process root node                  =      0.0340
+
+ Elapsed time for factorization                     =      0.6954
+
+Leaving factorization with ...
+ RINFOG (2) Operations in node assembly             = 2.554D+08
+ ------ (3) Operations in node elimination          = 2.205D+11
+ ICNTL  (8) Scaling effectively used                =               7
+ INFOG  (9) Real space for factors                  =       149424826
+ INFOG (10) Integer space for factors               =         4371917
+ INFOG (11) Maximum front size                      =            4479
+ INFOG (29) Number of entries in factors            =       140870158
+ INFOG (12) Number of negative pivots               =          210078
+ INFOG (13) Number of delayed pivots                =             401
+ Number of 2x2 pivots in type 1 nodes               =              31
+ Number of 2x2 pivots in type 2 nodes               =               3
+ RINFOG(19) Smallest pivot WITH perturbed pivots    = 5.803D-07
+ RINFOG(20) Smallest pivot WITHOUT perturbed pivots = 5.803D-07
+ RINFOG(21) Largest pivot in absolute value         = 2.477D+01
+ INFOG (24) Effective value of ICNTL(12)            =               1
+ INFOG (14) Number of memory compress               =              41
+
+ Elapsed time in factorization driver               =      0.7639
+
+  Residual norms for GMRES solve
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001754
+ Time in solution step (fwd/bwd)  =       0.043639
+  .. Time in forward (fwd) step   =          0.020876
+  .. Time in ScaLAPACK root       =          0.001877
+  .. Time in backward (bwd) step  =          0.020868
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004003
+
+ Elapsed time in solve driver=       0.0560
+  0 (restart 0) KSP residual norm 5.004645e+01
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001730
+ Time in solution step (fwd/bwd)  =       0.043445
+  .. Time in forward (fwd) step   =          0.021036
+  .. Time in ScaLAPACK root       =          0.001851
+  .. Time in backward (bwd) step  =          0.020544
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004059
+
+ Elapsed time in solve driver=       0.0556
+  1 (restart 0) KSP residual norm 3.539301e+00
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001726
+ Time in solution step (fwd/bwd)  =       0.043096
+  .. Time in forward (fwd) step   =          0.020735
+  .. Time in ScaLAPACK root       =          0.001844
+  .. Time in backward (bwd) step  =          0.020501
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003991
+
+ Elapsed time in solve driver=       0.0552
+  2 (restart 0) KSP residual norm 4.047307e-01
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001668
+ Time in solution step (fwd/bwd)  =       0.043229
+  .. Time in forward (fwd) step   =          0.020838
+  .. Time in ScaLAPACK root       =          0.001864
+  .. Time in backward (bwd) step  =          0.020509
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004001
+
+ Elapsed time in solve driver=       0.0554
+  3 (restart 0) KSP residual norm 4.587982e-02
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001697
+ Time in solution step (fwd/bwd)  =       0.043889
+  .. Time in forward (fwd) step   =          0.020983
+  .. Time in ScaLAPACK root       =          0.001881
+  .. Time in backward (bwd) step  =          0.021007
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004063
+
+ Elapsed time in solve driver=       0.0562
+  4 (restart 0) KSP residual norm 1.118431e-02
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001728
+ Time in solution step (fwd/bwd)  =       0.044588
+  .. Time in forward (fwd) step   =          0.021341
+  .. Time in ScaLAPACK root       =          0.001907
+  .. Time in backward (bwd) step  =          0.021323
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004413
+
+ Elapsed time in solve driver=       0.0571
+  5 (restart 0) KSP residual norm 2.343787e-03
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001695
+ Time in solution step (fwd/bwd)  =       0.043348
+  .. Time in forward (fwd) step   =          0.020842
+  .. Time in ScaLAPACK root       =          0.001879
+  .. Time in backward (bwd) step  =          0.020610
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003965
+
+ Elapsed time in solve driver=       0.0554
+  6 (restart 0) KSP residual norm 7.656413e-04
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001666
+ Time in solution step (fwd/bwd)  =       0.047434
+  .. Time in forward (fwd) step   =          0.022099
+  .. Time in ScaLAPACK root       =          0.002121
+  .. Time in backward (bwd) step  =          0.023197
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004563
+
+ Elapsed time in solve driver=       0.0602
+  7 (restart 0) KSP residual norm 2.720092e-04
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001699
+ Time in solution step (fwd/bwd)  =       0.042981
+  .. Time in forward (fwd) step   =          0.020517
+  .. Time in ScaLAPACK root       =          0.001833
+  .. Time in backward (bwd) step  =          0.020616
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004047
+
+ Elapsed time in solve driver=       0.0554
+  8 (restart 0) KSP residual norm 8.124861e-05
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001711
+ Time in solution step (fwd/bwd)  =       0.043086
+  .. Time in forward (fwd) step   =          0.020651
+  .. Time in ScaLAPACK root       =          0.001841
+  .. Time in backward (bwd) step  =          0.020577
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004077
+
+ Elapsed time in solve driver=       0.0551
+  9 (restart 0) KSP residual norm 3.556012e-05
+GMRES solver converged in 9 iterations (avg. reduction factor: 2.074e-01)
+
+Greedy iteration 1 (n = 4): ω* = 8.947e+01 GHz (5.144e-01), error = 2.461e-02, memory = 0/2
+ Field energy E (1.929e-12 J) + H (9.012e-13 J) = 2.831e-12 J
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   2      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+****** FACTORIZATION STEP ********
+
+ GLOBAL STATISTICS PRIOR NUMERICAL FACTORIZATION ...
+ Number of working processes                =              30
+ ICNTL(22) Out-of-core option               =               0
+ ICNTL(35) BLR activation (eff. choice)     =               0
+ ICNTL(37) BLR CB compression (eff. choice) =               0
+ ICNTL(40) Mixed/adaptive precision BLR     =               0
+ ICNTL(49) Compact workarray S (end facto.) =               0
+ ICNTL(56) Effective value during facto.    =               0
+ ICNTL(14) Memory relaxation                =              20
+ INFOG(3) Real space for factors (estimated)=       148896075
+ INFOG(4) Integer space for factors (estim.)=         4458612
+ Maximum frontal size (estimated)           =            4464
+ Number of nodes in the tree                =           16917
+ ICNTL(23) Memory allowed (value on host)   =               0
+           Sum over all procs               =               0
+ Memory provided by user, sum of LWK_USER   =               0
+ Effective threshold for pivoting, CNTL(1)  =      0.1000D-01
+
+ Statistics on the scaling phase
+ Elapsed time for scaling                   =      0.0261
+ Max difference from 1 after scaling the entries for ONE-NORM (option 7/8)   = 0.10D+00
+
+ Average Effective size of S     (based on INFO(39))=              9904345
+
+ Redistrib: total data local/sent           =          304989         9706452
+ Elapsed time to reformat/distribute matrix =      0.0378
+
+
+ Allocated buffers
+ ------------------
+ Size of reception buffer in bytes ...... =      2411660
+ Size of async. emission buffer (bytes).. =      9670746
+ Small emission buffer (bytes) .......... =        20372
+ ** Memory allocated, max in Mbytes             (INFOG(18)):         311
+
+ ** Memory allocated, total in Mbytes           (INFOG(19)):        7377
+ ** Memory effectively used, max in  Mbytes     (INFOG(21)):         279
+ ** Memory effectively used, total in Mbytes    (INFOG(22)):        6678
+
+ Elapsed time to process root node                  =      0.0341
+
+ Elapsed time for factorization                     =      0.7025
+
+Leaving factorization with ...
+ RINFOG (2) Operations in node assembly             = 2.559D+08
+ ------ (3) Operations in node elimination          = 2.217D+11
+ ICNTL  (8) Scaling effectively used                =               7
+ INFOG  (9) Real space for factors                  =       149656201
+ INFOG (10) Integer space for factors               =         4372617
+ INFOG (11) Maximum front size                      =            4491
+ INFOG (29) Number of entries in factors            =       141099338
+ INFOG (12) Number of negative pivots               =          210078
+ INFOG (13) Number of delayed pivots                =             611
+ Number of 2x2 pivots in type 1 nodes               =              40
+ Number of 2x2 pivots in type 2 nodes               =               8
+ RINFOG(19) Smallest pivot WITH perturbed pivots    = 4.462D-07
+ RINFOG(20) Smallest pivot WITHOUT perturbed pivots = 4.462D-07
+ RINFOG(21) Largest pivot in absolute value         = 3.197D+01
+ INFOG (24) Effective value of ICNTL(12)            =               1
+ INFOG (14) Number of memory compress               =              40
+
+ Elapsed time in factorization driver               =      0.7708
+
+  Residual norms for GMRES solve
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001757
+ Time in solution step (fwd/bwd)  =       0.043570
+  .. Time in forward (fwd) step   =          0.020832
+  .. Time in ScaLAPACK root       =          0.001883
+  .. Time in backward (bwd) step  =          0.020826
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004044
+
+ Elapsed time in solve driver=       0.0565
+  0 (restart 0) KSP residual norm 4.590713e+01
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001720
+ Time in solution step (fwd/bwd)  =       0.042907
+  .. Time in forward (fwd) step   =          0.020758
+  .. Time in ScaLAPACK root       =          0.001881
+  .. Time in backward (bwd) step  =          0.020251
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003983
+
+ Elapsed time in solve driver=       0.0564
+  1 (restart 0) KSP residual norm 3.199923e+00
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001687
+ Time in solution step (fwd/bwd)  =       0.042310
+  .. Time in forward (fwd) step   =          0.020479
+  .. Time in ScaLAPACK root       =          0.001832
+  .. Time in backward (bwd) step  =          0.019980
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003937
+
+ Elapsed time in solve driver=       0.0548
+  2 (restart 0) KSP residual norm 3.444199e-01
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001695
+ Time in solution step (fwd/bwd)  =       0.042597
+  .. Time in forward (fwd) step   =          0.020470
+  .. Time in ScaLAPACK root       =          0.001836
+  .. Time in backward (bwd) step  =          0.020274
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004051
+
+ Elapsed time in solve driver=       0.0552
+  3 (restart 0) KSP residual norm 3.832545e-02
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001705
+ Time in solution step (fwd/bwd)  =       0.042671
+  .. Time in forward (fwd) step   =          0.020514
+  .. Time in ScaLAPACK root       =          0.001866
+  .. Time in backward (bwd) step  =          0.020274
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004006
+
+ Elapsed time in solve driver=       0.0550
+  4 (restart 0) KSP residual norm 8.016572e-03
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001685
+ Time in solution step (fwd/bwd)  =       0.042576
+  .. Time in forward (fwd) step   =          0.020465
+  .. Time in ScaLAPACK root       =          0.001862
+  .. Time in backward (bwd) step  =          0.020233
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003953
+
+ Elapsed time in solve driver=       0.0551
+  5 (restart 0) KSP residual norm 1.564205e-03
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001675
+ Time in solution step (fwd/bwd)  =       0.042782
+  .. Time in forward (fwd) step   =          0.020570
+  .. Time in ScaLAPACK root       =          0.001868
+  .. Time in backward (bwd) step  =          0.020327
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003938
+
+ Elapsed time in solve driver=       0.0555
+  6 (restart 0) KSP residual norm 3.597477e-04
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001662
+ Time in solution step (fwd/bwd)  =       0.042231
+  .. Time in forward (fwd) step   =          0.020421
+  .. Time in ScaLAPACK root       =          0.001873
+  .. Time in backward (bwd) step  =          0.019920
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003954
+
+ Elapsed time in solve driver=       0.0545
+  7 (restart 0) KSP residual norm 1.356157e-04
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001713
+ Time in solution step (fwd/bwd)  =       0.042672
+  .. Time in forward (fwd) step   =          0.020662
+  .. Time in ScaLAPACK root       =          0.001837
+  .. Time in backward (bwd) step  =          0.020158
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003938
+
+ Elapsed time in solve driver=       0.0572
+  8 (restart 0) KSP residual norm 4.852314e-05
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.003547
+ Time in solution step (fwd/bwd)  =       0.042753
+  .. Time in forward (fwd) step   =          0.020600
+  .. Time in ScaLAPACK root       =          0.001828
+  .. Time in backward (bwd) step  =          0.020307
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003930
+
+ Elapsed time in solve driver=       0.0572
+  9 (restart 0) KSP residual norm 1.995460e-05
+GMRES solver converged in 9 iterations (avg. reduction factor: 1.964e-01)
+
+Greedy iteration 2 (n = 6): ω* = 6.502e+01 GHz (3.738e-01), error = 1.344e-02, memory = 1/2
+ Field energy E (1.590e-12 J) + H (1.119e-12 J) = 2.709e-12 J
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   2      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+****** FACTORIZATION STEP ********
+
+ GLOBAL STATISTICS PRIOR NUMERICAL FACTORIZATION ...
+ Number of working processes                =              30
+ ICNTL(22) Out-of-core option               =               0
+ ICNTL(35) BLR activation (eff. choice)     =               0
+ ICNTL(37) BLR CB compression (eff. choice) =               0
+ ICNTL(40) Mixed/adaptive precision BLR     =               0
+ ICNTL(49) Compact workarray S (end facto.) =               0
+ ICNTL(56) Effective value during facto.    =               0
+ ICNTL(14) Memory relaxation                =              20
+ INFOG(3) Real space for factors (estimated)=       148896075
+ INFOG(4) Integer space for factors (estim.)=         4458612
+ Maximum frontal size (estimated)           =            4464
+ Number of nodes in the tree                =           16917
+ ICNTL(23) Memory allowed (value on host)   =               0
+           Sum over all procs               =               0
+ Memory provided by user, sum of LWK_USER   =               0
+ Effective threshold for pivoting, CNTL(1)  =      0.1000D-01
+
+ Statistics on the scaling phase
+ Elapsed time for scaling                   =      0.0291
+ Max difference from 1 after scaling the entries for ONE-NORM (option 7/8)   = 0.10D+00
+
+ Average Effective size of S     (based on INFO(39))=              9904345
+
+ Redistrib: total data local/sent           =          304989         9706452
+ Elapsed time to reformat/distribute matrix =      0.0441
+
+
+ Allocated buffers
+ ------------------
+ Size of reception buffer in bytes ...... =      2411660
+ Size of async. emission buffer (bytes).. =      9670746
+ Small emission buffer (bytes) .......... =        20372
+ ** Memory allocated, max in Mbytes             (INFOG(18)):         311
+
+ ** Memory allocated, total in Mbytes           (INFOG(19)):        7377
+ ** Memory effectively used, max in  Mbytes     (INFOG(21)):         279
+ ** Memory effectively used, total in Mbytes    (INFOG(22)):        6682
+
+ Elapsed time to process root node                  =      0.0331
+
+ Elapsed time for factorization                     =      0.7064
+
+Leaving factorization with ...
+ RINFOG (2) Operations in node assembly             = 2.567D+08
+ ------ (3) Operations in node elimination          = 2.242D+11
+ ICNTL  (8) Scaling effectively used                =               7
+ INFOG  (9) Real space for factors                  =       150146040
+ INFOG (10) Integer space for factors               =         4373969
+ INFOG (11) Maximum front size                      =            4505
+ INFOG (29) Number of entries in factors            =       141580042
+ INFOG (12) Number of negative pivots               =          210078
+ INFOG (13) Number of delayed pivots                =            1044
+ Number of 2x2 pivots in type 1 nodes               =             101
+ Number of 2x2 pivots in type 2 nodes               =               9
+ RINFOG(19) Smallest pivot WITH perturbed pivots    = 1.754D-07
+ RINFOG(20) Smallest pivot WITHOUT perturbed pivots = 1.754D-07
+ RINFOG(21) Largest pivot in absolute value         = 3.761D+01
+ INFOG (24) Effective value of ICNTL(12)            =               1
+ INFOG (14) Number of memory compress               =              42
+
+ Elapsed time in factorization driver               =      0.7843
+
+  Residual norms for GMRES solve
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001977
+ Time in solution step (fwd/bwd)  =       0.044254
+  .. Time in forward (fwd) step   =          0.021369
+  .. Time in ScaLAPACK root       =          0.001851
+  .. Time in backward (bwd) step  =          0.021017
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004014
+
+ Elapsed time in solve driver=       0.0566
+  0 (restart 0) KSP residual norm 4.258627e+01
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001661
+ Time in solution step (fwd/bwd)  =       0.043405
+  .. Time in forward (fwd) step   =          0.020759
+  .. Time in ScaLAPACK root       =          0.001867
+  .. Time in backward (bwd) step  =          0.020763
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003988
+
+ Elapsed time in solve driver=       0.0555
+  1 (restart 0) KSP residual norm 2.971083e+00
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001668
+ Time in solution step (fwd/bwd)  =       0.043345
+  .. Time in forward (fwd) step   =          0.020885
+  .. Time in ScaLAPACK root       =          0.001848
+  .. Time in backward (bwd) step  =          0.020597
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003968
+
+ Elapsed time in solve driver=       0.0556
+  2 (restart 0) KSP residual norm 3.135493e-01
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001603
+ Time in solution step (fwd/bwd)  =       0.043579
+  .. Time in forward (fwd) step   =          0.020867
+  .. Time in ScaLAPACK root       =          0.001877
+  .. Time in backward (bwd) step  =          0.020819
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003937
+
+ Elapsed time in solve driver=       0.0553
+  3 (restart 0) KSP residual norm 3.465622e-02
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001686
+ Time in solution step (fwd/bwd)  =       0.043386
+  .. Time in forward (fwd) step   =          0.020696
+  .. Time in ScaLAPACK root       =          0.001870
+  .. Time in backward (bwd) step  =          0.020804
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003978
+
+ Elapsed time in solve driver=       0.0553
+  4 (restart 0) KSP residual norm 6.951471e-03
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001652
+ Time in solution step (fwd/bwd)  =       0.043637
+  .. Time in forward (fwd) step   =          0.020937
+  .. Time in ScaLAPACK root       =          0.001827
+  .. Time in backward (bwd) step  =          0.020856
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004027
+
+ Elapsed time in solve driver=       0.0557
+  5 (restart 0) KSP residual norm 1.360882e-03
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001688
+ Time in solution step (fwd/bwd)  =       0.043364
+  .. Time in forward (fwd) step   =          0.020822
+  .. Time in ScaLAPACK root       =          0.001861
+  .. Time in backward (bwd) step  =          0.020723
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004020
+
+ Elapsed time in solve driver=       0.0550
+  6 (restart 0) KSP residual norm 2.692800e-04
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001672
+ Time in solution step (fwd/bwd)  =       0.043736
+  .. Time in forward (fwd) step   =          0.020851
+  .. Time in ScaLAPACK root       =          0.001811
+  .. Time in backward (bwd) step  =          0.021056
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.004018
+
+ Elapsed time in solve driver=       0.0555
+  7 (restart 0) KSP residual norm 9.335871e-05
+
+Entering DMUMPS 5.9.1 from C interface with JOB, N =   3      422176
+      executing #MPI =     30 and #OMP =      1
+
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =          10
+  --- (21)                                     =           1
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         0
+ ** Space in MBYTES used by this processor for solve      :       179
+ ** Avg. Space in MBYTES per working proc during solve    :       114
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.001694
+ Time in solution step (fwd/bwd)  =       0.043827
+  .. Time in forward (fwd) step   =          0.020991
+  .. Time in ScaLAPACK root       =          0.001916
+  .. Time in backward (bwd) step  =          0.020903
+ Time to gather solution(cent.sol)=       0.000000
+ Time for distributed solution    =       0.003979
+
+ Elapsed time in solve driver=       0.0556
+  8 (restart 0) KSP residual norm 3.591468e-05
+GMRES solver converged in 8 iterations (avg. reduction factor: 1.741e-01)
+
+Greedy iteration 3 (n = 8): ω* = 4.389e+01 GHz (2.523e-01), error = 4.580e-03, memory = 2/2
+ Field energy E (1.367e-12 J) + H (2.095e-12 J) = 3.462e-12 J
+
+Adaptive sampling converged with 5 frequency samples:
+ n = 10, error = 4.580e-03, tol = 2.000e-02, memory = 2/2
+ Sampled frequencies (GHz): 1.000e+00, 1.000e+02, 8.947e+01, 6.502e+01,
+                            4.389e+01
+ Sample errors: inf, inf, 2.461e-02, 1.344e-02, 4.580e-03
+ Total offline phase elapsed time: 4.85e+01 s
+
+Beginning fast frequency sweep online phase
+
+It 1/100, excitation 1: ω/2π = 1.000e+00 GHz (total elapsed time = 4.86e+01 s)
+
+ S[1][1] = -9.485e-01+1.586e-01i, |S[1][1]| = -3.398e-01, arg(S[1][1]) = +1.705e+02
+
+It 2/100, excitation 1: ω/2π = 2.000e+00 GHz (total elapsed time = 4.86e+01 s)
+
+ S[1][1] = -9.091e-01+3.015e-01i, |S[1][1]| = -3.744e-01, arg(S[1][1]) = +1.617e+02
+
+It 3/100, excitation 1: ω/2π = 3.000e+00 GHz (total elapsed time = 4.86e+01 s)
+
+ S[1][1] = -8.508e-01+4.344e-01i, |S[1][1]| = -3.975e-01, arg(S[1][1]) = +1.530e+02
+
+It 4/100, excitation 1: ω/2π = 4.000e+00 GHz (total elapsed time = 4.86e+01 s)
+
+ S[1][1] = -7.758e-01+5.533e-01i, |S[1][1]| = -4.189e-01, arg(S[1][1]) = +1.445e+02
+
+It 5/100, excitation 1: ω/2π = 5.000e+00 GHz (total elapsed time = 4.86e+01 s)
+
+ S[1][1] = -6.883e-01+6.557e-01i, |S[1][1]| = -4.398e-01, arg(S[1][1]) = +1.364e+02
+
+It 6/100, excitation 1: ω/2π = 6.000e+00 GHz (total elapsed time = 4.86e+01 s)
+
+ S[1][1] = -5.925e-01+7.406e-01i, |S[1][1]| = -4.595e-01, arg(S[1][1]) = +1.287e+02
+
+It 7/100, excitation 1: ω/2π = 7.000e+00 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = -4.923e-01+8.085e-01i, |S[1][1]| = -4.772e-01, arg(S[1][1]) = +1.213e+02
+
+It 8/100, excitation 1: ω/2π = 8.000e+00 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = -3.909e-01+8.602e-01i, |S[1][1]| = -4.922e-01, arg(S[1][1]) = +1.144e+02
+
+It 9/100, excitation 1: ω/2π = 9.000e+00 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = -2.910e-01+8.976e-01i, |S[1][1]| = -5.042e-01, arg(S[1][1]) = +1.080e+02
+
+It 10/100, excitation 1: ω/2π = 1.000e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = -1.943e-01+9.224e-01i, |S[1][1]| = -5.129e-01, arg(S[1][1]) = +1.019e+02
+
+It 11/100, excitation 1: ω/2π = 1.100e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = -1.021e-01+9.365e-01i, |S[1][1]| = -5.185e-01, arg(S[1][1]) = +9.622e+01
+
+It 12/100, excitation 1: ω/2π = 1.200e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = -1.511e-02+9.416e-01i, |S[1][1]| = -5.211e-01, arg(S[1][1]) = +9.092e+01
+
+It 13/100, excitation 1: ω/2π = 1.300e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +6.634e-02+9.394e-01i, |S[1][1]| = -5.211e-01, arg(S[1][1]) = +8.596e+01
+
+It 14/100, excitation 1: ω/2π = 1.400e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +1.421e-01+9.312e-01i, |S[1][1]| = -5.188e-01, arg(S[1][1]) = +8.132e+01
+
+It 15/100, excitation 1: ω/2π = 1.500e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +2.123e-01+9.182e-01i, |S[1][1]| = -5.147e-01, arg(S[1][1]) = +7.698e+01
+
+It 16/100, excitation 1: ω/2π = 1.600e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +2.772e-01+9.014e-01i, |S[1][1]| = -5.089e-01, arg(S[1][1]) = +7.291e+01
+
+It 17/100, excitation 1: ω/2π = 1.700e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +3.369e-01+8.817e-01i, |S[1][1]| = -5.019e-01, arg(S[1][1]) = +6.909e+01
+
+It 18/100, excitation 1: ω/2π = 1.800e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +3.919e-01+8.596e-01i, |S[1][1]| = -4.940e-01, arg(S[1][1]) = +6.549e+01
+
+It 19/100, excitation 1: ω/2π = 1.900e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +4.424e-01+8.358e-01i, |S[1][1]| = -4.854e-01, arg(S[1][1]) = +6.210e+01
+
+It 20/100, excitation 1: ω/2π = 2.000e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +4.889e-01+8.106e-01i, |S[1][1]| = -4.763e-01, arg(S[1][1]) = +5.891e+01
+
+It 21/100, excitation 1: ω/2π = 2.100e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +5.315e-01+7.846e-01i, |S[1][1]| = -4.669e-01, arg(S[1][1]) = +5.589e+01
+
+It 22/100, excitation 1: ω/2π = 2.200e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +5.707e-01+7.579e-01i, |S[1][1]| = -4.573e-01, arg(S[1][1]) = +5.302e+01
+
+It 23/100, excitation 1: ω/2π = 2.300e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +6.066e-01+7.308e-01i, |S[1][1]| = -4.477e-01, arg(S[1][1]) = +5.030e+01
+
+It 24/100, excitation 1: ω/2π = 2.400e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +6.396e-01+7.035e-01i, |S[1][1]| = -4.381e-01, arg(S[1][1]) = +4.772e+01
+
+It 25/100, excitation 1: ω/2π = 2.500e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +6.700e-01+6.761e-01i, |S[1][1]| = -4.287e-01, arg(S[1][1]) = +4.526e+01
+
+It 26/100, excitation 1: ω/2π = 2.600e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +6.979e-01+6.488e-01i, |S[1][1]| = -4.194e-01, arg(S[1][1]) = +4.291e+01
+
+It 27/100, excitation 1: ω/2π = 2.700e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +7.235e-01+6.216e-01i, |S[1][1]| = -4.103e-01, arg(S[1][1]) = +4.067e+01
+
+It 28/100, excitation 1: ω/2π = 2.800e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +7.471e-01+5.946e-01i, |S[1][1]| = -4.014e-01, arg(S[1][1]) = +3.852e+01
+
+It 29/100, excitation 1: ω/2π = 2.900e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +7.688e-01+5.679e-01i, |S[1][1]| = -3.928e-01, arg(S[1][1]) = +3.646e+01
+
+It 30/100, excitation 1: ω/2π = 3.000e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +7.887e-01+5.415e-01i, |S[1][1]| = -3.844e-01, arg(S[1][1]) = +3.447e+01
+
+It 31/100, excitation 1: ω/2π = 3.100e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.070e-01+5.155e-01i, |S[1][1]| = -3.763e-01, arg(S[1][1]) = +3.257e+01
+
+It 32/100, excitation 1: ω/2π = 3.200e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.239e-01+4.898e-01i, |S[1][1]| = -3.685e-01, arg(S[1][1]) = +3.073e+01
+
+It 33/100, excitation 1: ω/2π = 3.300e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.393e-01+4.645e-01i, |S[1][1]| = -3.610e-01, arg(S[1][1]) = +2.896e+01
+
+It 34/100, excitation 1: ω/2π = 3.400e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.536e-01+4.395e-01i, |S[1][1]| = -3.538e-01, arg(S[1][1]) = +2.724e+01
+
+It 35/100, excitation 1: ω/2π = 3.500e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.666e-01+4.150e-01i, |S[1][1]| = -3.468e-01, arg(S[1][1]) = +2.559e+01
+
+It 36/100, excitation 1: ω/2π = 3.600e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.786e-01+3.908e-01i, |S[1][1]| = -3.400e-01, arg(S[1][1]) = +2.398e+01
+
+It 37/100, excitation 1: ω/2π = 3.700e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.896e-01+3.670e-01i, |S[1][1]| = -3.336e-01, arg(S[1][1]) = +2.242e+01
+
+It 38/100, excitation 1: ω/2π = 3.800e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.996e-01+3.436e-01i, |S[1][1]| = -3.273e-01, arg(S[1][1]) = +2.090e+01
+
+It 39/100, excitation 1: ω/2π = 3.900e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.088e-01+3.205e-01i, |S[1][1]| = -3.214e-01, arg(S[1][1]) = +1.943e+01
+
+It 40/100, excitation 1: ω/2π = 4.000e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.172e-01+2.978e-01i, |S[1][1]| = -3.156e-01, arg(S[1][1]) = +1.799e+01
+
+It 41/100, excitation 1: ω/2π = 4.100e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.248e-01+2.755e-01i, |S[1][1]| = -3.101e-01, arg(S[1][1]) = +1.659e+01
+
+It 42/100, excitation 1: ω/2π = 4.200e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.317e-01+2.535e-01i, |S[1][1]| = -3.048e-01, arg(S[1][1]) = +1.522e+01
+
+It 43/100, excitation 1: ω/2π = 4.300e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.379e-01+2.318e-01i, |S[1][1]| = -2.997e-01, arg(S[1][1]) = +1.388e+01
+
+It 44/100, excitation 1: ω/2π = 4.400e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.434e-01+2.104e-01i, |S[1][1]| = -2.948e-01, arg(S[1][1]) = +1.257e+01
+
+It 45/100, excitation 1: ω/2π = 4.500e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.484e-01+1.894e-01i, |S[1][1]| = -2.901e-01, arg(S[1][1]) = +1.129e+01
+
+It 46/100, excitation 1: ω/2π = 4.600e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.528e-01+1.686e-01i, |S[1][1]| = -2.856e-01, arg(S[1][1]) = +1.004e+01
+
+It 47/100, excitation 1: ω/2π = 4.700e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.567e-01+1.481e-01i, |S[1][1]| = -2.813e-01, arg(S[1][1]) = +8.802e+00
+
+It 48/100, excitation 1: ω/2π = 4.800e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.601e-01+1.279e-01i, |S[1][1]| = -2.771e-01, arg(S[1][1]) = +7.591e+00
+
+It 49/100, excitation 1: ω/2π = 4.900e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.630e-01+1.080e-01i, |S[1][1]| = -2.732e-01, arg(S[1][1]) = +6.399e+00
+
+It 50/100, excitation 1: ω/2π = 5.000e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.654e-01+8.832e-02i, |S[1][1]| = -2.693e-01, arg(S[1][1]) = +5.227e+00
+
+It 51/100, excitation 1: ω/2π = 5.100e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.674e-01+6.888e-02i, |S[1][1]| = -2.657e-01, arg(S[1][1]) = +4.072e+00
+
+It 52/100, excitation 1: ω/2π = 5.200e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.690e-01+4.966e-02i, |S[1][1]| = -2.622e-01, arg(S[1][1]) = +2.934e+00
+
+It 53/100, excitation 1: ω/2π = 5.300e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.702e-01+3.067e-02i, |S[1][1]| = -2.589e-01, arg(S[1][1]) = +1.811e+00
+
+It 54/100, excitation 1: ω/2π = 5.400e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.709e-01+1.190e-02i, |S[1][1]| = -2.557e-01, arg(S[1][1]) = +7.021e-01
+
+It 55/100, excitation 1: ω/2π = 5.500e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.713e-01-6.672e-03i, |S[1][1]| = -2.526e-01, arg(S[1][1]) = -3.936e-01
+
+It 56/100, excitation 1: ω/2π = 5.600e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.713e-01-2.505e-02i, |S[1][1]| = -2.497e-01, arg(S[1][1]) = -1.477e+00
+
+It 57/100, excitation 1: ω/2π = 5.700e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.710e-01-4.323e-02i, |S[1][1]| = -2.469e-01, arg(S[1][1]) = -2.549e+00
+
+It 58/100, excitation 1: ω/2π = 5.800e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.703e-01-6.124e-02i, |S[1][1]| = -2.443e-01, arg(S[1][1]) = -3.611e+00
+
+It 59/100, excitation 1: ω/2π = 5.900e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.693e-01-7.907e-02i, |S[1][1]| = -2.418e-01, arg(S[1][1]) = -4.663e+00
+
+It 60/100, excitation 1: ω/2π = 6.000e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.680e-01-9.674e-02i, |S[1][1]| = -2.394e-01, arg(S[1][1]) = -5.707e+00
+
+It 61/100, excitation 1: ω/2π = 6.100e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.663e-01-1.142e-01i, |S[1][1]| = -2.372e-01, arg(S[1][1]) = -6.743e+00
+
+It 62/100, excitation 1: ω/2π = 6.200e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.644e-01-1.316e-01i, |S[1][1]| = -2.351e-01, arg(S[1][1]) = -7.771e+00
+
+It 63/100, excitation 1: ω/2π = 6.300e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.621e-01-1.488e-01i, |S[1][1]| = -2.331e-01, arg(S[1][1]) = -8.793e+00
+
+It 64/100, excitation 1: ω/2π = 6.400e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.595e-01-1.659e-01i, |S[1][1]| = -2.312e-01, arg(S[1][1]) = -9.808e+00
+
+It 65/100, excitation 1: ω/2π = 6.500e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.566e-01-1.828e-01i, |S[1][1]| = -2.295e-01, arg(S[1][1]) = -1.082e+01
+
+It 66/100, excitation 1: ω/2π = 6.600e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.534e-01-1.996e-01i, |S[1][1]| = -2.278e-01, arg(S[1][1]) = -1.183e+01
+
+It 67/100, excitation 1: ω/2π = 6.700e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.500e-01-2.163e-01i, |S[1][1]| = -2.263e-01, arg(S[1][1]) = -1.283e+01
+
+It 68/100, excitation 1: ω/2π = 6.800e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.462e-01-2.329e-01i, |S[1][1]| = -2.250e-01, arg(S[1][1]) = -1.383e+01
+
+It 69/100, excitation 1: ω/2π = 6.900e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.421e-01-2.493e-01i, |S[1][1]| = -2.237e-01, arg(S[1][1]) = -1.482e+01
+
+It 70/100, excitation 1: ω/2π = 7.000e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.378e-01-2.656e-01i, |S[1][1]| = -2.226e-01, arg(S[1][1]) = -1.581e+01
+
+It 71/100, excitation 1: ω/2π = 7.100e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.332e-01-2.819e-01i, |S[1][1]| = -2.216e-01, arg(S[1][1]) = -1.681e+01
+
+It 72/100, excitation 1: ω/2π = 7.200e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.283e-01-2.980e-01i, |S[1][1]| = -2.207e-01, arg(S[1][1]) = -1.780e+01
+
+It 73/100, excitation 1: ω/2π = 7.300e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.231e-01-3.140e-01i, |S[1][1]| = -2.199e-01, arg(S[1][1]) = -1.879e+01
+
+It 74/100, excitation 1: ω/2π = 7.400e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.176e-01-3.299e-01i, |S[1][1]| = -2.193e-01, arg(S[1][1]) = -1.978e+01
+
+It 75/100, excitation 1: ω/2π = 7.500e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.118e-01-3.457e-01i, |S[1][1]| = -2.188e-01, arg(S[1][1]) = -2.077e+01
+
+It 76/100, excitation 1: ω/2π = 7.600e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +9.057e-01-3.615e-01i, |S[1][1]| = -2.184e-01, arg(S[1][1]) = -2.176e+01
+
+It 77/100, excitation 1: ω/2π = 7.700e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.993e-01-3.771e-01i, |S[1][1]| = -2.182e-01, arg(S[1][1]) = -2.275e+01
+
+It 78/100, excitation 1: ω/2π = 7.800e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.927e-01-3.926e-01i, |S[1][1]| = -2.181e-01, arg(S[1][1]) = -2.374e+01
+
+It 79/100, excitation 1: ω/2π = 7.900e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.857e-01-4.081e-01i, |S[1][1]| = -2.181e-01, arg(S[1][1]) = -2.474e+01
+
+It 80/100, excitation 1: ω/2π = 8.000e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.784e-01-4.235e-01i, |S[1][1]| = -2.182e-01, arg(S[1][1]) = -2.574e+01
+
+It 81/100, excitation 1: ω/2π = 8.100e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.709e-01-4.387e-01i, |S[1][1]| = -2.186e-01, arg(S[1][1]) = -2.674e+01
+
+It 82/100, excitation 1: ω/2π = 8.200e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.630e-01-4.539e-01i, |S[1][1]| = -2.190e-01, arg(S[1][1]) = -2.774e+01
+
+It 83/100, excitation 1: ω/2π = 8.300e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.548e-01-4.690e-01i, |S[1][1]| = -2.196e-01, arg(S[1][1]) = -2.875e+01
+
+It 84/100, excitation 1: ω/2π = 8.400e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.463e-01-4.840e-01i, |S[1][1]| = -2.204e-01, arg(S[1][1]) = -2.977e+01
+
+It 85/100, excitation 1: ω/2π = 8.500e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.375e-01-4.990e-01i, |S[1][1]| = -2.213e-01, arg(S[1][1]) = -3.079e+01
+
+It 86/100, excitation 1: ω/2π = 8.600e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.283e-01-5.138e-01i, |S[1][1]| = -2.223e-01, arg(S[1][1]) = -3.181e+01
+
+It 87/100, excitation 1: ω/2π = 8.700e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.188e-01-5.285e-01i, |S[1][1]| = -2.236e-01, arg(S[1][1]) = -3.284e+01
+
+It 88/100, excitation 1: ω/2π = 8.800e+01 GHz (total elapsed time = 4.87e+01 s)
+
+ S[1][1] = +8.090e-01-5.432e-01i, |S[1][1]| = -2.250e-01, arg(S[1][1]) = -3.388e+01
+
+It 89/100, excitation 1: ω/2π = 8.900e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +7.988e-01-5.577e-01i, |S[1][1]| = -2.266e-01, arg(S[1][1]) = -3.492e+01
+
+It 90/100, excitation 1: ω/2π = 9.000e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +7.883e-01-5.722e-01i, |S[1][1]| = -2.284e-01, arg(S[1][1]) = -3.597e+01
+
+It 91/100, excitation 1: ω/2π = 9.100e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +7.774e-01-5.865e-01i, |S[1][1]| = -2.303e-01, arg(S[1][1]) = -3.703e+01
+
+It 92/100, excitation 1: ω/2π = 9.200e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +7.661e-01-6.008e-01i, |S[1][1]| = -2.325e-01, arg(S[1][1]) = -3.810e+01
+
+It 93/100, excitation 1: ω/2π = 9.300e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +7.545e-01-6.149e-01i, |S[1][1]| = -2.349e-01, arg(S[1][1]) = -3.918e+01
+
+It 94/100, excitation 1: ω/2π = 9.400e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +7.425e-01-6.289e-01i, |S[1][1]| = -2.375e-01, arg(S[1][1]) = -4.027e+01
+
+It 95/100, excitation 1: ω/2π = 9.500e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +7.301e-01-6.428e-01i, |S[1][1]| = -2.403e-01, arg(S[1][1]) = -4.136e+01
+
+It 96/100, excitation 1: ω/2π = 9.600e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +7.173e-01-6.565e-01i, |S[1][1]| = -2.434e-01, arg(S[1][1]) = -4.247e+01
+
+It 97/100, excitation 1: ω/2π = 9.700e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +7.040e-01-6.702e-01i, |S[1][1]| = -2.467e-01, arg(S[1][1]) = -4.359e+01
+
+It 98/100, excitation 1: ω/2π = 9.800e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +6.904e-01-6.836e-01i, |S[1][1]| = -2.503e-01, arg(S[1][1]) = -4.472e+01
+
+It 99/100, excitation 1: ω/2π = 9.900e+01 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +6.763e-01-6.970e-01i, |S[1][1]| = -2.541e-01, arg(S[1][1]) = -4.586e+01
+
+It 100/100, excitation 1: ω/2π = 1.000e+02 GHz (total elapsed time = 4.88e+01 s)
+
+ S[1][1] = +6.618e-01-7.101e-01i, |S[1][1]| = -2.583e-01, arg(S[1][1]) = -4.702e+01
+
+Entering DMUMPS 5.9.1 from C interface with JOB =  -2
+      executing #MPI =     30 and #OMP =      1
+
+Completed 0 iterations of adaptive mesh refinement (AMR):
+ Indicator norm = 1.371e-01, global unknowns = 1059912
+ Max. iterations = 0, tol. = 1.000e-02
+
+Estimated peak per-rank memory usage is: Min. 352.4M, Max. 438.0M, Avg. 382.2M, Total 11.2G
+Estimated peak per-node memory usage is: Min. 11.2G, Max. 11.2G, Avg. 11.2G, Total 11.2G
+
+Elapsed Time Report (s)           Min.        Max.        Avg.
+==============================================================
+Initialization                   0.276       0.998       0.974
+  Mesh Preprocessing             0.508       1.229       0.532
+Operator Construction            0.445       0.594       0.541
+  Wave Ports                     0.001       0.051       0.025
+Linear Solve                     1.051       1.753       1.618
+  Setup                         14.319      14.418      14.345
+  Preconditioner                 9.614      10.333       9.766
+  Coarse Solve                   2.831       2.910       2.865
+PROM Construction                0.422       0.426       0.425
+PROM Solve                       0.044       0.107       0.070
+Estimation                       0.098       0.109       0.104
+  Construction                   1.122       1.125       1.123
+  Solve                         18.943      18.948      18.945
+Postprocessing                   0.166       0.210       0.193
+Disk IO                          0.410       0.411       0.411
+--------------------------------------------------------------
+Total                           52.564      52.626      52.588
+
+Peak Memory                   Per-Node       Total   Total HWM
+==============================================================
+Initialization                   82.3M       82.3M       82.3M
+  Mesh Preprocessing            198.6M      198.6M      280.9M
+Operator Construction             1.4G        1.4G        1.7G
+  Wave Ports                      0.0K        0.0K        1.7G
+Linear Solve                    451.8M      451.8M        2.1G
+  Setup                           6.4G        6.4G        8.5G
+  Preconditioner                 33.9M       33.9M        8.5G
+  Coarse Solve                  337.1M      337.1M        8.9G
+PROM Construction               800.0K      800.0K        8.9G
+PROM Solve                        4.3M        4.3M        8.9G
+Estimation                       17.2M       17.2M        8.9G
+  Construction                    1.0G        1.0G        9.9G
+  Solve                           5.5M        5.5M        9.9G
+Postprocessing                   48.3M       48.3M       10.0G
+Disk IO                          62.1M       62.1M       10.0G
+--------------------------------------------------------------
+Total                            10.4G       10.4G       10.4G
+

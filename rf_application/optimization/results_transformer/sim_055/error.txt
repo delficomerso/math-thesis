@@ -1,0 +1,77 @@
+Traceback (most recent call last):
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 127, in __iter__
+    for part in self._httpcore_stream:
+                ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 407, in __iter__
+    raise exc from None
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 403, in __iter__
+    for part in self._stream:
+                ^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 342, in __iter__
+    raise exc
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 334, in __iter__
+    for chunk in self._connection._receive_response_body(**kwargs):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 203, in _receive_response_body
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/bo_transformer.py", line 411, in _simulate_child
+    freq, zd = simulate(*args, sim_dir, runner)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/bo_transformer.py", line 230, in simulate
+    sp = sim.run()
+         ^^^^^^^^^
+  File "/home/delfi/Documents/gsim/src/gsim/palace/driven.py", line 136, in run
+    result = super().run(
+             ^^^^^^^^^^^^
+  File "/home/delfi/Documents/gsim/src/gsim/palace/base.py", line 2334, in run
+    return self.wait_for_results(verbose=verbose, parent_dir=parent_dir)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/gsim/src/gsim/palace/base.py", line 2255, in wait_for_results
+    return gcloud.wait_for_results(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/gsim/src/gsim/gcloud.py", line 699, in wait_for_results
+    run_result = _download_job(job, parent_dir, verbose != "quiet")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/gsim/src/gsim/gcloud.py", line 410, in _download_job
+    raw_results = sim.download_results(job, output_dir=sim_dir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/gdsfactoryplus/sim.py", line 261, in download_results
+    _download_file(url, archive_path)
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/gdsfactoryplus/sim.py", line 563, in _download_file
+    for chunk in response.iter_bytes(chunk_size=8192):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpx/_models.py", line 897, in iter_bytes
+    for raw_bytes in self.iter_raw():
+                     ^^^^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpx/_models.py", line 951, in iter_raw
+    for raw_stream_bytes in self.stream:
+                            ^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpx/_client.py", line 153, in __iter__
+    for chunk in self._stream:
+                 ^^^^^^^^^^^^
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 126, in __iter__
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/delfi/Documents/tesis_de_licenciatura/opti_bayesiana/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out

@@ -1,0 +1,320 @@
+{
+  "ElapsedTime": {
+    "Counts": {
+      "Adaptation": 0,
+      "CoarseSolve": 242,
+      "Construction": 2,
+      "DiskIO": 5,
+      "Div.-FreeProjection": 0,
+      "Eigenproblem": 0,
+      "EigenvalueSolve": 0,
+      "Estimation": 42,
+      "FarFields": 0,
+      "Fieldreconstruction": 0,
+      "Gridfunction": 0,
+      "Initialization": 2,
+      "LinearSolve": 21,
+      "MeshPreprocessing": 2,
+      "Modepostprocessing": 0,
+      "OperatorConstruction": 1,
+      "PROMConstruction": 55,
+      "PROMSolve": 421,
+      "Paraview": 0,
+      "Postprocessing": 423,
+      "Preconditioner": 242,
+      "Rebalancing": 0,
+      "Setup": 21,
+      "Solve": 42,
+      "TimeStepping": 0,
+      "Total": 1,
+      "WavePorts": 520
+    },
+    "Durations": {
+      "Adaptation": 0.0,
+      "CoarseSolve": 16.390934950000002,
+      "Construction": 1.1091695860000002,
+      "DiskIO": 0.459184491,
+      "Div.-FreeProjection": 0.0,
+      "Eigenproblem": 0.0,
+      "EigenvalueSolve": 0.0,
+      "Estimation": 0.4525862499999999,
+      "FarFields": 0.0,
+      "Fieldreconstruction": 0.0,
+      "Gridfunction": 0.0,
+      "Initialization": 0.302265357,
+      "LinearSolve": 9.716077596000002,
+      "MeshPreprocessing": 1.375838297,
+      "Modepostprocessing": 0.0,
+      "OperatorConstruction": 2.2977072859999996,
+      "PROMConstruction": 3.1650137390000004,
+      "PROMSolve": 1.3356350650000026,
+      "Paraview": 0.0,
+      "Postprocessing": 1.1666206419999985,
+      "Preconditioner": 53.755144426000065,
+      "Rebalancing": 0.0,
+      "Setup": 72.57162057900001,
+      "Solve": 153.324996694,
+      "TimeStepping": 0.0,
+      "Total": 318.407266908,
+      "WavePorts": 0.26571068599999964
+    }
+  },
+  "Excitations": [
+    [
+      [
+        1,
+        {
+          "CurrentDipole": [],
+          "FloquetPort": [],
+          "LumpedPort": [
+            1
+          ],
+          "SurfaceCurrent": [],
+          "WavePort": []
+        }
+      ],
+      [
+        2,
+        {
+          "CurrentDipole": [],
+          "FloquetPort": [],
+          "LumpedPort": [
+            2
+          ],
+          "SurfaceCurrent": [],
+          "WavePort": []
+        }
+      ],
+      [
+        3,
+        {
+          "CurrentDipole": [],
+          "FloquetPort": [],
+          "LumpedPort": [
+            3
+          ],
+          "SurfaceCurrent": [],
+          "WavePort": []
+        }
+      ],
+      [
+        4,
+        {
+          "CurrentDipole": [],
+          "FloquetPort": [],
+          "LumpedPort": [
+            4
+          ],
+          "SurfaceCurrent": [],
+          "WavePort": []
+        }
+      ]
+    ]
+  ],
+  "GitTag": "e1bdf9b7d8eb09cf32f947510b527ad879cc9e15",
+  "LinearSolver": {
+    "TotalIts": 221,
+    "TotalSolves": 21
+  },
+  "PeakMemoryGrowthMegabytes": {
+    "Max": {
+      "Adaptation": 0.0,
+      "CoarseSolve": 23.13671875,
+      "Construction": 42.98828125,
+      "DiskIO": 57.45703125,
+      "Div.-FreeProjection": 0.0,
+      "Eigenproblem": 0.0,
+      "EigenvalueSolve": 0.0,
+      "Estimation": 5.25,
+      "FarFields": 0.0,
+      "Fieldreconstruction": 0.0,
+      "Gridfunction": 0.0,
+      "Initialization": 3.33203125,
+      "LinearSolve": 24.25,
+      "MeshPreprocessing": 67.11328125,
+      "Modepostprocessing": 0.0,
+      "OperatorConstruction": 58.546875,
+      "PROMConstruction": 0.28515625,
+      "PROMSolve": 0.27734375,
+      "Paraview": 0.0,
+      "Postprocessing": 2.53515625,
+      "Preconditioner": 3.25,
+      "Rebalancing": 0.0,
+      "Setup": 313.64453125,
+      "Solve": 2.0,
+      "TimeStepping": 0.0,
+      "Total": 468.828125,
+      "WavePorts": 0.0
+    },
+    "Min": {
+      "Adaptation": 0.0,
+      "CoarseSolve": 10.78125,
+      "Construction": 2.78125,
+      "DiskIO": 0.0,
+      "Div.-FreeProjection": 0.0,
+      "Eigenproblem": 0.0,
+      "EigenvalueSolve": 0.0,
+      "Estimation": 0.0,
+      "FarFields": 0.0,
+      "Fieldreconstruction": 0.0,
+      "Gridfunction": 0.0,
+      "Initialization": 1.6328125,
+      "LinearSolve": 0.0,
+      "MeshPreprocessing": 4.4609375,
+      "Modepostprocessing": 0.0,
+      "OperatorConstruction": 0.5,
+      "PROMConstruction": 0.0,
+      "PROMSolve": 0.0,
+      "Paraview": 0.0,
+      "Postprocessing": 0.52734375,
+      "Preconditioner": 0.0,
+      "Rebalancing": 0.0,
+      "Setup": 238.0859375,
+      "Solve": 0.0,
+      "TimeStepping": 0.0,
+      "Total": 388.625,
+      "WavePorts": 0.0
+    },
+    "Sum": {
+      "Adaptation": 0.0,
+      "CoarseSolve": 454.76953125,
+      "Construction": 1124.86328125,
+      "DiskIO": 70.05859375,
+      "Div.-FreeProjection": 0.0,
+      "Eigenproblem": 0.0,
+      "EigenvalueSolve": 0.0,
+      "Estimation": 22.25,
+      "FarFields": 0.0,
+      "Fieldreconstruction": 0.0,
+      "Gridfunction": 0.0,
+      "Initialization": 77.1328125,
+      "LinearSolve": 515.0,
+      "MeshPreprocessing": 215.578125,
+      "Modepostprocessing": 0.0,
+      "OperatorConstruction": 1582.1328125,
+      "PROMConstruction": 0.7890625,
+      "PROMSolve": 0.52734375,
+      "Paraview": 0.0,
+      "Postprocessing": 52.53515625,
+      "Preconditioner": 45.8046875,
+      "Rebalancing": 0.0,
+      "Setup": 8014.56640625,
+      "Solve": 7.765625,
+      "TimeStepping": 0.0,
+      "Total": 12539.98828125,
+      "WavePorts": 0.0
+    }
+  },
+  "PeakMemoryMegabytes": {
+    "Average": 446.6274739583333,
+    "Max": 497.8984375,
+    "Min": 417.76953125,
+    "Total": 13398.82421875
+  },
+  "PeakNodeMemoryGrowthMegabytes": {
+    "Max": {
+      "Adaptation": 0.0,
+      "CoarseSolve": 454.76953125,
+      "Construction": 1124.86328125,
+      "DiskIO": 70.05859375,
+      "Div.-FreeProjection": 0.0,
+      "Eigenproblem": 0.0,
+      "EigenvalueSolve": 0.0,
+      "Estimation": 22.25,
+      "FarFields": 0.0,
+      "Fieldreconstruction": 0.0,
+      "Gridfunction": 0.0,
+      "Initialization": 77.1328125,
+      "LinearSolve": 515.0,
+      "MeshPreprocessing": 215.578125,
+      "Modepostprocessing": 0.0,
+      "OperatorConstruction": 1582.1328125,
+      "PROMConstruction": 0.7890625,
+      "PROMSolve": 0.52734375,
+      "Paraview": 0.0,
+      "Postprocessing": 52.53515625,
+      "Preconditioner": 45.8046875,
+      "Rebalancing": 0.0,
+      "Setup": 8014.56640625,
+      "Solve": 7.765625,
+      "TimeStepping": 0.0,
+      "Total": 12539.98828125,
+      "WavePorts": 0.0
+    },
+    "Min": {
+      "Adaptation": 0.0,
+      "CoarseSolve": 454.76953125,
+      "Construction": 1124.86328125,
+      "DiskIO": 70.05859375,
+      "Div.-FreeProjection": 0.0,
+      "Eigenproblem": 0.0,
+      "EigenvalueSolve": 0.0,
+      "Estimation": 22.25,
+      "FarFields": 0.0,
+      "Fieldreconstruction": 0.0,
+      "Gridfunction": 0.0,
+      "Initialization": 77.1328125,
+      "LinearSolve": 515.0,
+      "MeshPreprocessing": 215.578125,
+      "Modepostprocessing": 0.0,
+      "OperatorConstruction": 1582.1328125,
+      "PROMConstruction": 0.7890625,
+      "PROMSolve": 0.52734375,
+      "Paraview": 0.0,
+      "Postprocessing": 52.53515625,
+      "Preconditioner": 45.8046875,
+      "Rebalancing": 0.0,
+      "Setup": 8014.56640625,
+      "Solve": 7.765625,
+      "TimeStepping": 0.0,
+      "Total": 12539.98828125,
+      "WavePorts": 0.0
+    },
+    "Sum": {
+      "Adaptation": 0.0,
+      "CoarseSolve": 454.76953125,
+      "Construction": 1124.86328125,
+      "DiskIO": 70.05859375,
+      "Div.-FreeProjection": 0.0,
+      "Eigenproblem": 0.0,
+      "EigenvalueSolve": 0.0,
+      "Estimation": 22.25,
+      "FarFields": 0.0,
+      "Fieldreconstruction": 0.0,
+      "Gridfunction": 0.0,
+      "Initialization": 77.1328125,
+      "LinearSolve": 515.0,
+      "MeshPreprocessing": 215.578125,
+      "Modepostprocessing": 0.0,
+      "OperatorConstruction": 1582.1328125,
+      "PROMConstruction": 0.7890625,
+      "PROMSolve": 0.52734375,
+      "Paraview": 0.0,
+      "Postprocessing": 52.53515625,
+      "Preconditioner": 45.8046875,
+      "Rebalancing": 0.0,
+      "Setup": 8014.56640625,
+      "Solve": 7.765625,
+      "TimeStepping": 0.0,
+      "Total": 12539.98828125,
+      "WavePorts": 0.0
+    }
+  },
+  "PeakNodeMemoryMegabytes": {
+    "Average": 13398.82421875,
+    "Max": 13398.82421875,
+    "Min": 13398.82421875,
+    "Total": 13398.82421875
+  },
+  "Problem": {
+    "DegreesOfFreedom": 1179746,
+    "Iteration": 1,
+    "MPISize": 30,
+    "MeshElements": 161492,
+    "MultigridDegreesOfFreedom": [
+      235704,
+      1179746
+    ],
+    "OpenMPThreads": 1
+  }
+}

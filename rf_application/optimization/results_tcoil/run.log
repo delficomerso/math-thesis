@@ -1,0 +1,111 @@
+[2026-10-23 09:31:52] start: runner=cloud, C_L=100 fF, F_SPEC=60 GHz, C_B searched up to 40 fF, 0 evaluations already in evals.csv
+[2026-10-23 09:33:50] eval   0 [init] diameter=66.3 w=3.78 s=3.98 -> ok  BW=81.1 GHz RL=29.2 dB C_B=5.8 fF k=0.302  (115 s)
+[2026-10-23 09:35:21] eval   1 [init] diameter=69.0 w=2.51 s=5.42 -> ok  BW=79.7 GHz RL=21.0 dB C_B=6.0 fF k=0.266  (90 s)
+[2026-10-23 09:36:36] eval   2 [init] diameter=77.8 w=4.27 s=2.46 -> ok  BW=77.9 GHz RL=16.6 dB C_B=0.0 fF k=0.439  (75 s)
+[2026-10-23 09:38:01] eval   3 [init] diameter=60.9 w=3.47 s=4.89 -> ok  BW=82.2 GHz RL=30.2 dB C_B=12.5 fF k=0.230  (85 s)
+[2026-10-23 09:39:16] eval   4 [init] diameter=71.1 w=4.74 s=5.65 -> ok  BW=81.9 GHz RL=32.1 dB C_B=11.0 fF k=0.224  (75 s)
+[2026-10-23 09:40:31] eval   5 [init] diameter=75.4 w=3.01 s=3.22 -> ok  BW=78.9 GHz RL=16.1 dB C_B=0.0 fF k=0.402  (75 s)
+[2026-10-23 09:41:46] eval   6 [init] diameter=70.8 w=4.21 s=4.16 -> ok  BW=80.9 GHz RL=27.0 dB C_B=5.0 fF k=0.306  (75 s)
+[2026-10-23 09:42:51] eval   7 [init] diameter=51.6 w=2.01 s=2.72 -> ok  BW=80.3 GHz RL=30.7 dB C_B=4.5 fF k=0.349  (65 s)
+[2026-10-23 09:42:53] candidate log-acq=3.722
+[2026-10-23 09:44:13] eval   8 [bo] diameter=64.2 w=4.60 s=4.56 -> ok  BW=82.2 GHz RL=27.2 dB C_B=12.8 fF k=0.240  (80 s)
+[2026-10-23 09:44:15] candidate log-acq=2.942
+[2026-10-23 09:45:25] eval   9 [bo] diameter=57.5 w=2.94 s=2.79 -> ok  BW=80.1 GHz RL=31.0 dB C_B=4.0 fF k=0.354  (70 s)
+[2026-10-23 09:45:26] candidate log-acq=2.731
+[2026-10-23 09:46:26] eval  10 [bo] diameter=50.2 w=3.09 s=4.49 -> ok  BW=82.9 GHz RL=20.6 dB C_B=20.3 fF k=0.184  (60 s)
+[2026-10-23 09:46:28] candidate log-acq=2.794
+[2026-10-23 09:48:28] eval  11 [bo] diameter=57.0 w=2.00 s=2.15 -> ok  BW=78.4 GHz RL=21.4 dB C_B=0.0 fF k=0.431  (120 s)
+[2026-10-23 09:48:30] candidate log-acq=3.003
+[2026-10-23 09:49:45] eval  12 [bo] diameter=53.0 w=2.70 s=3.06 -> ok  BW=80.9 GHz RL=30.2 dB C_B=9.0 fF k=0.312  (75 s)
+[2026-10-23 09:49:46] candidate log-acq=3.197
+[2026-10-23 09:50:56] eval  13 [bo] diameter=59.9 w=3.43 s=3.53 -> ok  BW=81.2 GHz RL=32.1 dB C_B=7.8 fF k=0.303  (70 s)
+[2026-10-23 09:50:58] candidate log-acq=2.525
+[2026-10-23 09:52:23] eval  14 [bo] diameter=69.0 w=4.27 s=6.00 -> ok  BW=81.9 GHz RL=31.7 dB C_B=12.3 fF k=0.207  (85 s)
+[2026-10-23 09:52:26] candidate log-acq=2.479
+[2026-10-23 09:53:26] eval  15 [bo] diameter=47.4 w=2.12 s=2.15 -> ok  BW=78.9 GHz RL=30.0 dB C_B=6.8 fF k=0.369  (60 s)
+[2026-10-23 09:53:27] candidate log-acq=2.179
+[2026-10-23 09:54:43] eval  16 [bo] diameter=56.8 w=3.56 s=2.28 -> ok  BW=78.5 GHz RL=31.4 dB C_B=5.5 fF k=0.372  (75 s)
+[2026-10-23 09:54:44] candidate log-acq=1.927
+[2026-10-23 09:56:09] eval  17 [bo] diameter=72.9 w=4.51 s=6.00 -> ok  BW=81.4 GHz RL=30.7 dB C_B=10.0 fF k=0.223  (85 s)
+[2026-10-23 09:56:11] candidate log-acq=1.509
+[2026-10-23 09:57:17] eval  18 [bo] diameter=60.6 w=3.50 s=2.44 -> ok  BW=78.9 GHz RL=30.6 dB C_B=2.0 fF k=0.383  (65 s)
+[2026-10-23 09:57:20] candidate log-acq=1.391
+[2026-10-23 09:58:30] eval  19 [bo] diameter=57.6 w=3.77 s=4.74 -> ok  BW=82.7 GHz RL=24.0 dB C_B=16.0 fF k=0.207  (70 s)
+[2026-10-23 09:58:31] candidate log-acq=1.812
+[2026-10-23 09:59:46] eval  20 [bo] diameter=61.5 w=3.13 s=3.95 -> ok  BW=81.4 GHz RL=30.4 dB C_B=6.8 fF k=0.293  (75 s)
+[2026-10-23 09:59:50] candidate log-acq=1.682
+[2026-10-23 10:00:55] eval  21 [bo] diameter=48.2 w=2.00 s=3.86 -> ok  BW=82.3 GHz RL=26.5 dB C_B=14.0 fF k=0.240  (65 s)
+[2026-10-23 10:00:57] candidate log-acq=1.505
+[2026-10-23 10:02:02] eval  22 [bo] diameter=51.8 w=2.71 s=2.00 -> ok  BW=77.9 GHz RL=31.7 dB C_B=4.5 fF k=0.394  (65 s)
+[2026-10-23 10:02:05] candidate log-acq=0.866
+[2026-10-23 10:03:30] eval  23 [bo] diameter=65.4 w=3.83 s=5.60 -> ok  BW=82.0 GHz RL=31.5 dB C_B=12.5 fF k=0.214  (85 s)
+[2026-10-23 10:03:32] candidate log-acq=0.921
+[2026-10-23 10:05:22] eval  24 [bo] diameter=69.2 w=4.56 s=5.63 -> ok  BW=82.0 GHz RL=31.6 dB C_B=12.0 fF k=0.218  (110 s)
+[2026-10-23 10:05:27] candidate log-acq=0.757
+[2026-10-23 10:06:32] eval  25 [bo] diameter=56.5 w=3.23 s=2.42 -> ok  BW=79.1 GHz RL=32.2 dB C_B=4.5 fF k=0.368  (65 s)
+[2026-10-23 10:06:35] candidate log-acq=0.594
+[2026-10-23 10:07:55] eval  26 [bo] diameter=73.0 w=5.00 s=5.60 -> ok  BW=81.8 GHz RL=32.4 dB C_B=10.0 fF k=0.230  (80 s)
+[2026-10-23 10:07:58] candidate log-acq=0.658
+[2026-10-23 10:09:48] eval  27 [bo] diameter=71.4 w=5.00 s=5.29 -> ok  BW=81.9 GHz RL=32.1 dB C_B=11.0 fF k=0.236  (110 s)
+[2026-10-23 10:09:52] candidate log-acq=0.411
+[2026-10-23 10:10:57] eval  28 [bo] diameter=40.9 w=2.00 s=4.58 -> ok  BW=83.5 GHz RL=17.5 dB C_B=27.2 fF k=0.126  (65 s)
+[2026-10-23 10:10:59] candidate log-acq=0.996
+[2026-10-23 10:12:09] eval  29 [bo] diameter=44.5 w=2.00 s=5.29 -> ok  BW=83.5 GHz RL=19.2 dB C_B=24.2 fF k=0.120  (70 s)
+[2026-10-23 10:12:13] candidate log-acq=0.359
+[2026-10-23 10:13:38] eval  30 [bo] diameter=62.0 w=3.91 s=5.37 -> ok  BW=82.5 GHz RL=27.1 dB C_B=14.5 fF k=0.202  (85 s)
+[2026-10-23 10:13:42] candidate log-acq=0.649
+[2026-10-23 10:14:57] eval  31 [bo] diameter=66.9 w=3.57 s=6.00 -> ok  BW=81.5 GHz RL=31.3 dB C_B=11.0 fF k=0.210  (75 s)
+[2026-10-23 10:15:00] candidate log-acq=0.421
+[2026-10-23 10:17:05] eval  32 [bo] diameter=79.4 w=5.00 s=6.00 -> ok  BW=80.8 GHz RL=26.1 dB C_B=7.8 fF k=0.245  (125 s)
+[2026-10-23 10:17:09] candidate log-acq=0.090
+[2026-10-23 10:18:54] eval  33 [bo] diameter=47.7 w=2.04 s=4.91 -> ok  BW=83.0 GHz RL=22.8 dB C_B=19.0 fF k=0.170  (105 s)
+[2026-10-23 10:18:57] candidate log-acq=-0.723
+[2026-10-23 10:19:57] eval  34 [bo] diameter=47.4 w=2.21 s=5.21 -> ok  BW=83.3 GHz RL=21.0 dB C_B=21.5 fF k=0.144  (60 s)
+[2026-10-23 10:20:01] candidate log-acq=0.180
+[2026-10-23 10:21:11] eval  35 [bo] diameter=50.1 w=2.00 s=2.00 -> ok  BW=78.2 GHz RL=30.4 dB C_B=1.5 fF k=0.407  (70 s)
+[2026-10-23 10:21:17] candidate log-acq=0.007
+[2026-10-23 10:22:07] eval  36 [bo] diameter=41.5 w=3.50 s=2.00 -> ok  BW=77.5 GHz RL=16.4 dB C_B=25.8 fF k=0.271  (50 s)
+[2026-10-23 10:22:11] candidate log-acq=-0.952
+[2026-10-23 10:23:41] eval  37 [bo] diameter=64.9 w=4.17 s=5.48 -> ok  BW=82.3 GHz RL=29.1 dB C_B=13.5 fF k=0.209  (90 s)
+[2026-10-23 10:23:44] candidate log-acq=-0.547
+[2026-10-23 10:24:44] eval  38 [bo] diameter=58.0 w=3.34 s=2.91 -> ok  BW=80.2 GHz RL=32.2 dB C_B=6.5 fF k=0.337  (60 s)
+[2026-10-23 10:24:49] candidate log-acq=-1.083
+[2026-10-23 10:26:04] eval  39 [bo] diameter=58.0 w=3.47 s=5.34 -> ok  BW=82.8 GHz RL=24.8 dB C_B=16.2 fF k=0.187  (75 s)
+[2026-10-23 10:26:09] candidate log-acq=-1.213
+[2026-10-23 10:27:29] eval  40 [bo] diameter=72.0 w=5.00 s=4.82 -> ok  BW=81.6 GHz RL=32.6 dB C_B=8.3 fF k=0.261  (80 s)
+[2026-10-23 10:27:32] candidate log-acq=-1.116
+[2026-10-23 10:28:37] eval  41 [bo] diameter=68.6 w=5.00 s=3.34 -> ok  BW=80.4 GHz RL=32.8 dB C_B=5.5 fF k=0.323  (65 s)
+[2026-10-23 10:28:41] candidate log-acq=1.180
+[2026-10-23 10:29:51] eval  42 [bo] diameter=66.6 w=5.00 s=2.00 -> ok  BW=76.4 GHz RL=33.1 dB C_B=0.0 fF k=0.410  (70 s)
+[2026-10-23 10:29:54] candidate log-acq=1.104
+[2026-10-23 10:31:00] eval  43 [bo] diameter=68.7 w=5.00 s=2.16 -> ok  BW=77.1 GHz RL=31.0 dB C_B=0.0 fF k=0.408  (65 s)
+[2026-10-23 10:31:03] candidate log-acq=2.274
+[2026-10-23 10:32:24] eval  44 [bo] diameter=65.0 w=5.00 s=2.39 -> ok  BW=78.1 GHz RL=31.7 dB C_B=4.8 fF k=0.369  (80 s)
+[2026-10-23 10:32:27] candidate log-acq=0.114
+[2026-10-23 10:33:42] eval  45 [bo] diameter=69.9 w=5.00 s=4.70 -> ok  BW=81.8 GHz RL=31.9 dB C_B=10.2 fF k=0.256  (75 s)
+[2026-10-23 10:33:45] candidate log-acq=-0.883
+[2026-10-23 10:35:30] eval  46 [bo] diameter=65.7 w=4.73 s=2.00 -> ok  BW=76.6 GHz RL=32.5 dB C_B=0.0 fF k=0.413  (105 s)
+[2026-10-23 10:35:34] candidate log-acq=-0.300
+[2026-10-23 10:36:44] eval  47 [bo] diameter=66.9 w=4.95 s=2.64 -> ok  BW=78.9 GHz RL=32.9 dB C_B=3.8 fF k=0.362  (70 s)
+[2026-10-23 10:36:49] candidate log-acq=-0.937
+[2026-10-23 10:38:09] eval  48 [bo] diameter=67.2 w=5.00 s=2.89 -> ok  BW=79.6 GHz RL=32.7 dB C_B=5.5 fF k=0.346  (80 s)
+[2026-10-23 10:38:12] candidate log-acq=-0.440
+[2026-10-23 10:39:12] eval  49 [bo] diameter=42.9 w=2.00 s=4.98 -> ok  BW=83.5 GHz RL=18.4 dB C_B=25.5 fF k=0.122  (60 s)
+[2026-10-23 10:39:12] successful evaluations: 50, Pareto front (16 points):
+[2026-10-23 10:39:12]    BW=  76.4 GHz  RL= 33.1 dB  C_B= 0.0 fF  k=0.410  L1= 109.6 pH   diameter=66.6 w=5.00 s=2.00  (results_tcoil/sim_042)
+[2026-10-23 10:39:12]    BW=  78.9 GHz  RL= 32.9 dB  C_B= 3.8 fF  k=0.362  L1= 111.5 pH   diameter=66.9 w=4.95 s=2.64  (results_tcoil/sim_047)
+[2026-10-23 10:39:12]    BW=  80.4 GHz  RL= 32.8 dB  C_B= 5.5 fF  k=0.323  L1= 115.2 pH   diameter=68.6 w=5.00 s=3.34  (results_tcoil/sim_041)
+[2026-10-23 10:39:12]    BW=  81.6 GHz  RL= 32.6 dB  C_B= 8.3 fF  k=0.261  L1= 123.3 pH   diameter=72.0 w=5.00 s=4.82  (results_tcoil/sim_040)
+[2026-10-23 10:39:12]    BW=  81.8 GHz  RL= 32.4 dB  C_B=10.0 fF  k=0.230  L1= 125.4 pH   diameter=73.0 w=5.00 s=5.60  (results_tcoil/sim_026)
+[2026-10-23 10:39:12]    BW=  81.9 GHz  RL= 32.1 dB  C_B=11.0 fF  k=0.236  L1= 121.6 pH   diameter=71.4 w=5.00 s=5.29  (results_tcoil/sim_027)
+[2026-10-23 10:39:12]    BW=  82.0 GHz  RL= 31.6 dB  C_B=12.0 fF  k=0.218  L1= 121.5 pH   diameter=69.2 w=4.56 s=5.63  (results_tcoil/sim_024)
+[2026-10-23 10:39:12]    BW=  82.0 GHz  RL= 31.5 dB  C_B=12.5 fF  k=0.214  L1= 121.4 pH   diameter=65.4 w=3.83 s=5.60  (results_tcoil/sim_023)
+[2026-10-23 10:39:12]    BW=  82.2 GHz  RL= 30.2 dB  C_B=12.5 fF  k=0.230  L1= 115.1 pH   diameter=60.9 w=3.47 s=4.89  (results_tcoil/sim_003)
+[2026-10-23 10:39:12]    BW=  82.3 GHz  RL= 29.1 dB  C_B=13.5 fF  k=0.209  L1= 115.7 pH   diameter=64.9 w=4.17 s=5.48  (results_tcoil/sim_037)
+[2026-10-23 10:39:12]    BW=  82.5 GHz  RL= 27.1 dB  C_B=14.5 fF  k=0.202  L1= 111.7 pH   diameter=62.0 w=3.91 s=5.37  (results_tcoil/sim_030)
+[2026-10-23 10:39:12]    BW=  82.8 GHz  RL= 24.8 dB  C_B=16.2 fF  k=0.187  L1= 107.2 pH   diameter=58.0 w=3.47 s=5.34  (results_tcoil/sim_039)
+[2026-10-23 10:39:12]    BW=  83.0 GHz  RL= 22.8 dB  C_B=19.0 fF  k=0.170  L1= 100.9 pH   diameter=47.7 w=2.04 s=4.91  (results_tcoil/sim_033)
+[2026-10-23 10:39:12]    BW=  83.3 GHz  RL= 21.0 dB  C_B=21.5 fF  k=0.144  L1=  97.2 pH   diameter=47.4 w=2.21 s=5.21  (results_tcoil/sim_034)
+[2026-10-23 10:39:12]    BW=  83.5 GHz  RL= 19.2 dB  C_B=24.2 fF  k=0.120  L1=  92.5 pH   diameter=44.5 w=2.00 s=5.29  (results_tcoil/sim_029)
+[2026-10-23 10:39:12]    BW=  83.5 GHz  RL= 18.4 dB  C_B=25.5 fF  k=0.122  L1=  88.6 pH   diameter=42.9 w=2.00 s=4.98  (results_tcoil/sim_049)
+[2026-10-23 10:39:12] done after 1.12 h

@@ -1,0 +1,7 @@
+.venv/
+IHP-Open-PDK/
+_build/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.msh

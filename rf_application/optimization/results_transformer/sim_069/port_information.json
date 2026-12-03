@@ -1,0 +1,36 @@
+{
+    "ports": [
+        {
+            "portnumber": 1,
+            "name": "Pd",
+            "Z0": 50,
+            "type": "lumped",
+            "direction": "X",
+            "length": 10.0,
+            "width": 3.0,
+            "xmin": -5.0,
+            "xmax": 5.0,
+            "ymin": -101.58,
+            "ymax": -101.58,
+            "zmin": 11.030000000000001,
+            "zmax": 14.030000000000001
+        },
+        {
+            "portnumber": 2,
+            "name": "Sd",
+            "Z0": 50,
+            "type": "lumped",
+            "direction": "X",
+            "length": 10.0,
+            "width": 0.4900000000000002,
+            "xmin": -5.0,
+            "xmax": 5.0,
+            "ymin": 101.58,
+            "ymax": 101.58,
+            "zmin": 4.89,
+            "zmax": 5.38
+        }
+    ],
+    "unit": 1e-06,
+    "name": "palace"
+}
