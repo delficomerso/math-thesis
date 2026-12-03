@@ -4,6 +4,7 @@ project:
   description: Notebooks and code that accompany the thesis.
   toc:
     - file: README.md
+    - file: thesis.md
     - title: Gaussian processes
       children:
         - file: gaussian_processes/gaussian_processes.ipynb
