@@ -12,7 +12,7 @@ Notebooks and code that accompany the thesis on Gaussian processes and Bayesian 
 
 ## Environment
 
-Everything runs in the single environment `.venv` (Python 3.12), built from `requirements.txt`. The notebooks use the kernel of that environment. To build it from scratch, from `opti_bayesiana`.
+Everything runs in the single environment `.venv` (Python 3.12), built from `requirements.txt`. The notebooks use the kernel of that environment. To build it from scratch, run these two commands from `opti_bayesiana`.
 
 ```
 python3.12 -m venv .venv
@@ -48,7 +48,7 @@ rf_application/
 
 ### DRC check
 
-`validation/drc.py` runs the DRC of the IHP PDK, so it needs a checkout of `IHP-Open-PDK` inside `opti_bayesiana`. From `opti_bayesiana`.
+`validation/drc.py` runs the DRC of the IHP PDK, so it needs a checkout of `IHP-Open-PDK` inside `opti_bayesiana`. To get it, run this command from `opti_bayesiana`.
 
 ```
 git clone https://github.com/IHP-GmbH/IHP-Open-PDK.git
@@ -79,7 +79,7 @@ To start an optimization from scratch, run it locally. The run stops at `MAX_EVA
 
 ### Usage
 
-From `rf_application/optimization/`, with the environment active.
+Run these commands from `rf_application/optimization/`, with the environment active.
 
 ```
 python bo_inductor.py --mesh-only      # build and mesh the first point, no simulation
