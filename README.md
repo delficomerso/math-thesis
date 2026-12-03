@@ -1,8 +1,8 @@
 # Gaussian Processes and Bayesian Optimization (thesis code)
 
-Delfina Belén Comerso Salzer
+**Author** Delfina Belén Comerso Salzer
 
-Notebooks and code that accompany the thesis on Gaussian processes and Bayesian optimization. The folders are the following.
+Notebooks and code of my undergraduate thesis in Mathematics at the University of Buenos Aires (UBA), on Gaussian processes and Bayesian optimization. The folders are the following.
 
 - `gaussian_processes` covers the prior and its mean and covariance functions, conditioning on exact and noisy observations, hyperparameter selection and averaging, and the continuity and global maximum of the sample paths.
 - `bayesian_optimization` covers decision theory for optimization, the utility functions (simple, global and cumulative reward, information gain) and the policies built from them, such as expected improvement, knowledge gradient and the batch and constrained versions.
@@ -90,3 +90,5 @@ python plot_results.py tcoil           # figures of a run
 ```
 
 Each script continues from the `evals.csv` of its `results_<component>` folder. To start from scratch without touching the saved thesis results, move or rename that folder first.
+
+Copyright © 2026 Delfina Belén Comerso Salzer. All rights reserved.
